@@ -114,7 +114,7 @@ export function isUnknownValue(v: string): boolean {
   return /^(Check|Verify|Varies|Unknown|Seller dependent|Unverified|—)|\?/.test(v);
 }
 
-export function computeMetadata(chair: RawChairTuple, day: string): ChairMetadata {
+export function computeMetadata(chair: RawChairTuple, day: string, id?: number): ChairMetadata {
   const [name, price, seat, lock, lumbar, arms, head, depth, cover, , note] = chair;
   const sale = note.includes('Sale ends Dec 25, 2026');
   const expired = sale && day > '2026-12-25';
@@ -161,9 +161,27 @@ export function computeMetadata(chair: RawChairTuple, day: string): ChairMetadat
   let meshCover = '—';
   if (/^ergoCentric tCentric/.test(name)) {
     meshCover = '12 yr';
+  } else if (/^Allsteel (Acuity|Lyric|Relate)$/.test(name)) {
+    meshCover = '12 yr';
+  } else if (/^HON (Nucleus|Convergence)$/.test(name)) {
+    meshCover = '12 yr';
+  } else if (
+    name === 'Via Seating Genie' ||
+    name === 'Neutral Posture 8000 Series' ||
+    /^SitOnIt (Focus 2\.0|Torsa|Amplify|Wit)$/.test(name) ||
+    name === 'Global G1 Ergo Select' ||
+    name === 'Steelcase Reply Air' ||
+    /^9to5 Seating (Strata|Vault)$/.test(name) ||
+    /^Nightingale (CXO|IC2)/.test(name)
+  ) {
+    meshCover = '5 yr';
+  } else if (name === 'AIS Natick') {
+    meshCover = '3–5 yr';
+  } else if (name === 'AIS Devens') {
+    meshCover = '3 yr';
   } else if (/^Autonomous ErgoChair (Pro|Ultra 2)/.test(name)) {
     meshCover = '2 yr';
-  } else if (name === 'Razer Fujin Pro') {
+  } else if (/^Razer Fujin/.test(name)) {
     meshCover = 'Up to 1 yr';
   }
 
@@ -181,19 +199,21 @@ export function computeMetadata(chair: RawChairTuple, day: string): ChairMetadat
 
   const coverage = Math.round((known.filter(Boolean).length / known.length) * 100);
 
-  let dateTag = '';
+  let checked = '—';
   if (PRICE_CHECKED_CHAIRS.has(name)) {
-    dateTag = 'Price';
+    checked = '2026-12-25 · Price';
+  } else if (id !== undefined && id >= 460) {
+    checked = '2026-12-26 · Added';
   } else if (meshCover !== '—') {
-    dateTag = 'Warranty';
+    checked = '2026-12-25 · Warranty';
   } else if (SPECS_CHECKED_CHAIRS.has(name)) {
-    dateTag = 'Specs';
+    checked = '2026-12-25 · Specs';
   } else if (
     /^(Moustache |Home Quarters |Costway |AnthroDesk |TygerClaw Premium Full Mesh|Sealy Huxley)/.test(
       name
     )
   ) {
-    dateTag = 'Listing';
+    checked = '2026-12-25 · Listing';
   }
 
   return {
@@ -208,7 +228,7 @@ export function computeMetadata(chair: RawChairTuple, day: string): ChairMetadat
     uncertain,
     expired,
     coverage,
-    checked: dateTag ? `2026-12-25 · ${dateTag}` : '—',
+    checked,
   };
 }
 
@@ -251,7 +271,7 @@ export function computeChairRow(
   personalEnabled: boolean,
   personalPoints: number
 ): ComputedChair {
-  const meta = computeMetadata(chair, day);
+  const meta = computeMetadata(chair, day, id);
   const ratings = computeRatings(chair, meta, weights);
   const sum = weights.reduce((a, b) => a + b, 0);
   const autoScore = sum
