@@ -1,4 +1,4 @@
-// Extracted from MadCuzDev/chair-comparison and expanded with verified Canadian listings (506 chairs & configurations)
+// Extracted from MadCuzDev/chair-comparison and expanded with verified Canadian listings (637 chairs & configurations)
 // Tuple format:
 // [0] name, [1] price (CAD), [2] seat/back, [3] recline lock, [4] lumbar,
 // [5] arms, [6] headrest, [7] seat depth, [8] warranty, [9] 7-digit base ratings,
@@ -121,7 +121,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "Seller dependent",
     "4442552",
     "Check the exact headrest, lumbar and mesh condition.",
-    "https://www.teknion.com/ca/product/seating/work-chairs2",
+    "https://www.teknion.com/products/product-detail/contessa",
     "Unverified",
     "",
     ""
@@ -750,7 +750,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "HON full lifetime*",
     "4333442",
     "Multiple controls sold under one name.",
-    "https://www.hon.com/sites/hon.com/files/ignition-2-0-reactiv-pricer.pdf#page=1",
+    "https://www.hon.com/products/series/ignition",
     "Service • ask HON",
     "https://www.hon.com/products/seating/task-chairs/ignition/hiwmmkdy2ahifcu22alsbt",
     "https://www.hon.com/discontinuations"
@@ -1838,7 +1838,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "Check floor model",
     "4333454",
     "OFL floor sale with headrest. Verify condition, pickup and remaining coverage.",
-    "https://oflfurniture.com/collections/x-chair-floor-model-sale",
+    "https://oflfurniture.com/products/x-chair-x2-k-sport-ergonomic-chair-with-headrest-floor-model-sale-save-607-60",
     "Check with seller",
     "",
     ""
@@ -4014,7 +4014,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "Check",
     "3333333",
     "Costco describes both mesh and memory foam. Confirm seat construction.",
-    "https://www.costco.ca/office-chairs.html",
+    "https://liquidationplus.com/products/sealy-lucky-mesh-office-chair",
     "Check with seller",
     "",
     ""
@@ -4983,7 +4983,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "Check",
     "4333541",
     "Multi-function control with forward pitch.",
-    "https://www.officestar.net/",
+    "https://officeseating.ca/progrid-high-back-managers-chair-92892-30/",
     "Check with seller",
     "",
     ""
@@ -5680,7 +5680,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "Check clearance",
     "3323351",
     "Clearance listing. Confirm stock and final sale terms.",
-    "https://chairlines.com/products/humanscale-world-one",
+    "https://ca.humanscale.com/products/seating/world-one",
     "Check catalog • confirm model",
     "",
     "https://shop.humanscale.com/en-ca/collections/replacement-parts-accessories"
@@ -5799,7 +5799,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "Check",
     "3333353",
     "Select ICMESHSEAT and mesh back. Dealer quote required. Confirm mechanism and arm options.",
-    "https://www.ergocentric.com/product-category/office-seating/icentric/",
+    "https://www.ergocentric.com/seats/icentric-mesh-seat-icmeshseat/",
     "Check with seller",
     "",
     ""
@@ -7737,7 +7737,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "1 yr",
     "2333233",
     "Floor model. Confirm condition and delivery. Mesh back with padded arms and headrest. Verify seat material.",
-    "https://www.homequarters.ca/products/owen-adjustable-mesh-office-chair",
+    "https://pineholm.ca/products/owen-ergonomic-mesh-office-chair-with-high-back-rotatable-headrest-flip-up-armrests-and-lumbar-support-grey",
     "Check with seller",
     "",
     ""
@@ -7856,7 +7856,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "12 yr",
     "5555442",
     "Staples Canada exclusive co-developed with ergoCentric. Patented 5 in infinite back height adjustment, airflow-molded elastomeric mesh back, 280 lb rating.",
-    "https://www.staples.ca/search?query=airCentric+3",
+    "https://www.staples.ca/products/3070812-en-gry-mattr-ergocentric-aircentric-3-task-chair-standard-seat-black",
     "Service • ergoCentric warranty",
     "https://www.ergocentric.com/resources/warranty/",
     "https://www.ergocentric.com/resources/warranty/warranty-claim-form/"
@@ -7873,7 +7873,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "12 yr",
     "5555442",
     "Staples Canada co-branded ergoCentric hybrid task chair. Free-float synchro tilt with infinite lock, 5 in back height adjustment, 280 lb rating.",
-    "https://www.staples.ca/search?query=sCentric+Hybrid",
+    "https://www.staples.ca/products/3070810-en-gry-mattr-ergocentric-scentric-hybrid-task-chair-black",
     "Service • ergoCentric warranty",
     "https://www.ergocentric.com/resources/warranty/",
     "https://www.ergocentric.com/resources/warranty/warranty-claim-form/"
@@ -7958,7 +7958,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "10 yr limited",
     "4444424",
     "IKEA Canada. Letafors fabric, synchronized tilt, height-adjustable headrest, tested to EN 1335 and ANSI/BIFMA X5.1 up to 125 kg (276 lb).",
-    "https://www.ikea.com/ca/en/search/?q=GR%C3%96NFJ%C3%84LL",
+    "https://www.ikea.com/ca/en/p/groenfjaell-office-chair-with-arm-headrest-letafors-gray-black-s69513917/",
     "Check • IKEA spare parts",
     "https://www.ikea.com/ca/en/customer-service/returns-claims/guarantee/",
     "https://www.ikea.com/ca/en/customer-service/spare-parts/"
@@ -7975,7 +7975,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "10 yr limited",
     "4444421",
     "IKEA Canada. Standard office configuration without headrest, synchronized tilt, adjustable lumbar and arms, 125 kg (276 lb) rated.",
-    "https://www.ikea.com/ca/en/search/?q=GR%C3%96NFJ%C3%84LL",
+    "https://www.ikea.com/ca/en/p/groenfjaell-office-chair-with-armrests-letafors-gray-black-00503478/",
     "Check • IKEA spare parts",
     "https://www.ikea.com/ca/en/customer-service/returns-claims/guarantee/",
     "https://www.ikea.com/ca/en/customer-service/spare-parts/"
@@ -7992,7 +7992,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "Check • Costco return",
     "3233551",
     "Costco Canada warehouse/online mesh seat and back chair by Whalen Furniture. 300 lb rating, mid-back, backed by Costco satisfaction guarantee.",
-    "https://www.costco.ca/CatalogSearch?keyword=Bayside+Metrex",
+    "https://baysidefurnishings.com/corc-8-5kd/",
     "Check with seller",
     "",
     ""
@@ -8009,7 +8009,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "1 yr limited",
     "4342441",
     "Staples Canada mesh-back task chair with padded fabric seat, synchro-tilt multi-position lock, sliding seat depth, 275 lb capacity. Short 1 yr warranty.",
-    "https://www.staples.ca/search?query=Ayalon+mesh+chair",
+    "https://www.walmart.com/ip/Union-Scale-Workplace2-0-Ergonomic-Ayalon-Mesh-Back-Fabric-Task-Chair-Black-Gray-UN59409/156493479",
     "Check with seller",
     "",
     ""
@@ -8281,7 +8281,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "Lifetime • 10 yr parts • 5 yr foam",
     "5555322",
     "Up to 15 ergonomic adjustments including infinite back/seat angle locks and inflatable lumbar option. 275 lb standard (Big & Tall variants available); check Canadian ergo dealer.",
-    "https://neutralposture.com/",
+    "https://csiergonomics.com/products/neutral-posture-8000-series-chair",
     "Dealer • parts by request",
     "https://neutralposture.com/",
     ""
@@ -8332,7 +8332,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "2–3 yr • 5 yr reg.",
     "4443454",
     "Full mesh-flannel weave ergonomic chair sold via AndaSeat Canada and retailers like Costco/Best Buy. 3D dual-pivot adjustable headrest, 7-level back height. Confirm retailer warranty length.",
-    "https://www.andaseat.ca/collections/all",
+    "https://www.andaseat.com/products/andaseat-x-air-series-mesh-office-chair",
     "Service • warranty claim",
     "https://www.andaseat.ca/pages/warranty",
     ""
@@ -8468,7 +8468,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "2 yr limited",
     "4443323",
     "Sold at Best Buy Canada, Amazon.ca, and Corsair. Wide flat quilted breathable fabric seat, Omniflex 5-way armrests, built-in 4-way lumbar knobs, magnetic neck pillow, 90–160° recline, 264 lb limit.",
-    "https://www.corsair.com/ca/en/c/gaming-furniture/gaming-chairs",
+    "https://www.corsair.com/ca/en/p/gaming-chairs/cf-9010066-ww/tc500-luxe-gaming-chair-shadow-cf-9010066-ww",
     "Service • warranty claim",
     "https://help.corsair.com/hc/en-us/articles/360033067832-Warranty-Corsair-Limited-Warranty",
     ""
@@ -8536,7 +8536,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "1 yr limited",
     "4442354",
     "High-tensile full mesh ergonomic chair listed at specialty Canadian stockists (e.g. shopRBC). Dynamic self-adjusting lumbar, sliding seat depth, 275 lb rated. Short 1 yr manufacturer warranty.",
-    "https://tx3.tech/chairs/",
+    "https://www.maxgaming.com/en/thunderx3/xtc-mesh-black",
     "Check with seller",
     "",
     ""
@@ -8655,7 +8655,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "5 yr • 400 lb",
     "5454323",
     "Canadian-made heavy-duty task chair rated up to 400 lb with steel base and reinforced multi-tilt mechanism. Verify dealer configuration and pricing.",
-    "https://www.ergocentric.com/product-category/office-seating/ecentric-executive/",
+    "https://www.ergocentric.com/product/ecentric-executive-heavy-duty/",
     "Direct / dealer",
     "https://www.ergocentric.com/resources/warranty/",
     "https://www.ergocentric.com/"
@@ -8723,7 +8723,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "10 yr • 2 yr multi-shift",
     "5454223",
     "Handcrafted in Calgary, AB with layered memory foam or Talalay latex seat and up to 350 lb KTSS PLUS knee-tilt option. Verify custom quote.",
-    "https://shoplifeformchairs.ca/",
+    "https://shoplifeformchairs.ca/products/ultimate-executive-high-back",
     "Direct / dealer",
     "https://shoplifeformchairs.ca/",
     "https://shoplifeformchairs.ca/"
@@ -8774,7 +8774,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "12 yr • parts + labor",
     "5555323",
     "Mississauga-based commercial ergonomic chair featuring patented 4-strap tension-adjustable back support and 350 lb rating. Dealer quote.",
-    "https://www.allseating.com/",
+    "https://www.allseating.com/collection/therapod-collection",
     "Dealer",
     "https://www.allseating.com/",
     "https://www.allseating.com/"
@@ -8791,7 +8791,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "12 yr • 24/7 parts + labor",
     "5455323",
     "Heavy-duty 24/7 intensive-use ergonomic chair with ballistic nylon back shroud and multi-shift Canadian parts-and-labor warranty. Dealer quote.",
-    "https://www.allseating.com/",
+    "https://www.allseating.com/products/chiroform-ultra",
     "Dealer",
     "https://www.allseating.com/",
     "https://www.allseating.com/"
@@ -8808,7 +8808,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "10 yr mech • 5 yr fabric",
     "4444331",
     "Toronto-headquartered Teknion task chair with weight-balanced synchro mechanism, 2.5-inch lumbar travel, and 275 lb commercial rating. Dealer quote.",
-    "https://www.teknion.com/ca/product/seating/work-chairs2",
+    "https://www.teknion.com/products/product-detail/visio",
     "Dealer",
     "https://www.teknion.com/ca/warranty",
     "https://www.teknion.com/ca/"
@@ -8825,7 +8825,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "10 yr mech • 5 yr parts",
     "4444331",
     "Commercial mesh-back task chair rated to 300 lb with multi-shift capability and synchro-tilt step lock. Verify Canadian dealer configuration.",
-    "https://www.teknion.com/ca/product/seating/work-chairs2",
+    "https://www.teknion.com/can/products/product-detail/around",
     "Dealer",
     "https://www.teknion.com/ca/warranty",
     "https://www.teknion.com/ca/"
@@ -8842,27 +8842,10 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "2 yr",
     "3333433",
     "Vancouver-based EffyDesk mid-budget mesh-back task chair with adjustable headrest and 3D arms; 2-year chair warranty.",
-    "https://effydesk.com/collections/chairs",
+    "https://effydesk.com/products/kaichair-ergonomic-chair",
     "Direct",
     "https://effydesk.com/pages/warranty",
     "https://effydesk.com/"
-  ],
-  [
-    "Progressive Desk Pro Glyder",
-    "450–550",
-    "Fabric/mesh",
-    "Steps",
-    "Adjustable",
-    "3D",
-    "Yes",
-    "Slide",
-    "15 yr",
-    "4445434",
-    "Mid-tier Glyder ergonomic chair from Progressive Desk Canada with breathable mesh back, adjustable headrest, seat slider, and 15-year warranty.",
-    "https://www.progressivedesk.ca/collections/ergonomic-chairs",
-    "Direct",
-    "https://www.progressivedesk.ca/pages/warranty",
-    "https://www.progressivedesk.ca/"
   ],
   [
     "Source CoolMesh Basic",
@@ -8876,7 +8859,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "Commercial limited",
     "3323431",
     "Value CoolMesh task chair from Source Office Furniture with Greenguard certification and ratchet back height; lacks Pro seat slider and forward tilt.",
-    "https://www.source.ca/",
+    "https://www.source.ca/products/coolmesh-value-chair",
     "Retail / dealer",
     "https://www.source.ca/",
     "https://www.source.ca/"
@@ -8910,7 +8893,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "10 yr limited",
     "2324421",
     "Compact Gunnared fabric conference/desk chair with lockable tilt, pressure-braking casters, and 10-year IKEA warranty; optional armrests.",
-    "https://www.ikea.com/ca/en/cat/langfjall-series-42267/",
+    "https://www.ikea.com/us/en/p/langfjaell-conference-chair-gunnared-dark-gray-black-s59177577/",
     "Retail",
     "https://www.ikea.com/ca/en/customer-service/returns-claims/guarantee/",
     "https://www.ikea.com/ca/en/"
@@ -8961,7 +8944,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "5 yr limited",
     "3333441",
     "All-mesh Staples Canada task chair rated to 275 lb with adjustable lumbar and ANSI/BIFMA testing; check seat frame edge width for thigh comfort.",
-    "https://www.staples.ca/search?query=FlexFit+Kroy+chair",
+    "https://www.staples.com/union-scale-flexfit-kroy-ergonomic-mesh-swivel-task-chair-black-un59456/product_2260271",
     "Retail",
     "https://www.staples.ca/",
     "https://www.staples.ca/"
@@ -8978,7 +8961,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "5 yr limited",
     "3323431",
     "Staples Canada mesh-back and foam-seat task chair rated to 275 lb for up to 7 hours/day with height-adjustable arms and basic tilt lock.",
-    "https://www.staples.ca/search?query=Staples+Carder+chair",
+    "https://www.staples.com/staples-carder-ergonomic-fabric-swivel-computer-and-desk-chair-black-24115-cc/product_136815",
     "Retail",
     "https://www.staples.ca/",
     "https://www.staples.ca/"
@@ -9012,7 +8995,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "1 yr limited",
     "3332433",
     "Structube Canada reclining mesh/fabric chair with adjustable headrest and pull-out footrest; check 1-year warranty and 7-day return terms.",
-    "https://www.structube.com/en_ca/",
+    "https://www.structube.com/en_ca/ergo-ergonomic-office-chair-84-86-71?pid=48626",
     "Retail",
     "https://www.structube.com/en_ca/warranty",
     "https://www.structube.com/en_ca/"
@@ -9029,7 +9012,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "1–3 yr • Costco return",
     "2323411",
     "Costco Canada licensed La-Z-Boy manager chair with ComfortCore Plus layered memory foam, flip-up padded arms, and 275 lb capacity.",
-    "https://www.costco.ca/",
+    "https://www.costco.ca/p/-/la-z-boy-office-manager-chair-with-flip-up-arms/4000289202",
     "Retail",
     "https://www.costco.ca/",
     "https://www.costco.ca/"
@@ -9097,7 +9080,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "Lifetime • 12 yr parts • 5 yr fabric",
     "5455321",
     "Heavy-duty multi-shift upholstered Steelcase task chair with independent seat/back angle and forward tilt; widely available pre-owned in Canada.",
-    "https://www.steelcase.com/products/office-chairs/",
+    "https://www.steelcase.com/product-line/453-criterion/",
     "Dealer",
     "https://www.steelcase.com/warranty/",
     "https://www.steelcase.com/"
@@ -9114,7 +9097,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "Seller dependent",
     "4443441",
     "Discontinued cellular polymer suspension chair rated around 350 lb; widely available refurbished at Canadian office liquidators. Inspect seat pad option.",
-    "https://www.hermanmiller.com/",
+    "https://www.officelogixshop.com/products/herman-miller-celle-chair-fully-loaded-open-box",
     "Used / dealer",
     "https://www.hermanmiller.com/customer-service/warranty-and-service/",
     "https://www.hermanmiller.com/"
@@ -9131,7 +9114,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "12 yr • parts + labor",
     "2435331",
     "Self-adjusting kinematic mono-shell chair with optional 3D knit cover and 350 lb commercial rating; minimal adjustments.",
-    "https://store.hermanmiller.com/office-chairs-ergonomic-chairs?lang=en_CA",
+    "https://www.hermanmiller.com/products/seating/office-chairs/zeph-chair/",
     "Direct / dealer",
     "https://www.hermanmiller.com/customer-service/warranty-and-service/",
     "https://store.hermanmiller.com/collection-replacement-parts?lang=en_CA"
@@ -9148,7 +9131,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "12 yr • parts + labor",
     "3445221",
     "Fully upholstered organic mid- or high-back chair with built-in PostureFit sacral support and self-adjusting tilt; 350 lb commercial rating.",
-    "https://store.hermanmiller.com/office-chairs-ergonomic-chairs?lang=en_CA",
+    "https://coi.ca/millerknoll/asari-chair-by-herman-miller/",
     "Direct / dealer",
     "https://www.hermanmiller.com/customer-service/warranty-and-service/",
     "https://store.hermanmiller.com/collection-replacement-parts?lang=en_CA"
@@ -9165,7 +9148,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "Seller dependent",
     "4443531",
     "Common Canadian office-liquidator find with breathable mesh back, synchro tilt, seat depth slide, and 265 lb commercial rating; inspect cylinder and arms.",
-    "https://www.haworth.com/na/en/products/seating.html",
+    "https://www.haworth.com/eu/en/products/seating/office-chairs/lively-mesh-back-office-chair",
     "Used / dealer",
     "https://store-ca.haworth.com/pages/warranty",
     "https://www.haworth.com/na/en/"
@@ -9182,7 +9165,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "10–12 yr",
     "4445331",
     "Weight-activated 3-point synchro mesh-back task chair with 4D arms and AFRDI Level 6 commercial rating. Confirm Canadian dealer availability.",
-    "https://www.haworth.com/na/en/products/seating.html",
+    "https://www.haworth.com/eu/en/products/seating/office-chairs/aloha-active-mesh-back-office-chair",
     "Dealer",
     "https://store-ca.haworth.com/pages/warranty",
     "https://www.haworth.com/na/en/"
@@ -9199,7 +9182,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "12 yr • multi-shift",
     "4445331",
     "ITO Design commercial task chair rated up to 325 lb for multi-shift use; available via dealers and Canadian pre-owned liquidators.",
-    "https://www.haworth.com/na/en/products/seating.html",
+    "https://www.haworth.com/na/en/products/seating/conference-chairs/x99-conference-chair",
     "Dealer",
     "https://store-ca.haworth.com/pages/warranty",
     "https://www.haworth.com/na/en/"
@@ -9216,7 +9199,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "12 yr • 24/7 parts + labor",
     "4545241",
     "Formway figure-8 flexible elastomer back that moves with multidirectional postures; Greenguard Gold certified with 12-year 24/7 warranty.",
-    "https://www.knoll.com/design-plan/products/by-category/seating/task-chairs",
+    "https://www.madisonseating.com/shop/regeneration-by-knoll-in-black/",
     "Dealer",
     "https://www.knoll.com/warranty",
     "https://www.knoll.com/"
@@ -9352,7 +9335,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "Lifetime • 12 yr parts",
     "4445331",
     "Multi-shift commercial task chair rated to 300 lb with self-adjusting pivoting back and lifetime structural mesh/carrier warranty for original owner.",
-    "https://www.allsteeloffice.com/products/seating/task/relate",
+    "https://www.allsteeloffice.com/relate",
     "Dealer",
     "https://www.allsteeloffice.com/warranty",
     "https://www.allsteeloffice.com/"
@@ -9369,7 +9352,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "Lifetime • 5 yr foam/upholstery",
     "4544431",
     "Frameless hammock-feel mesh back paired with thick contoured foam seat and seat slider; rated 275–300 lb with lifetime frame/mechanism warranty.",
-    "https://eurotechseating.com/",
+    "https://www.btod.com/eur-vera",
     "Dealer / retail",
     "https://eurotechseating.com/",
     "https://www.eurotechseating.com/"
@@ -9386,7 +9369,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "Lifetime • 5 yr foam/upholstery",
     "5354354",
     "Full-mesh task chair with single-lever multifunction control, 4D arms, adjustable headrest, and 275 lb capacity.",
-    "https://eurotechseating.com/",
+    "https://www.webstaurantstore.com/eurotech-seating-ioo-blk-ioo-black-mesh-synchro-tilt-office-chair/329ETIOOBLK.html",
     "Dealer / retail",
     "https://eurotechseating.com/",
     "https://www.eurotechseating.com/"
@@ -9420,7 +9403,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "Lifetime • 5 yr mesh/foam",
     "4445331",
     "Commercial ergonomic task chair rated to 300 lb with high-resilient molded foam seat and synchro-tilt options; available via Canadian dealers.",
-    "https://9to5seating.com/",
+    "https://9to5seating.com/product-detail/?chair_id=111",
     "Dealer",
     "https://9to5seating.com/warranty/",
     "https://9to5seating.com/"
@@ -9437,7 +9420,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "Lifetime • 5 yr foam/fabric",
     "4445321",
     "Heavy-use commercial task chair rated to 300 lb with 4-inch ratchet back adjustment and deep molded waterfall cushion.",
-    "https://9to5seating.com/",
+    "https://9to5seating.com/product-detail/?chair_id=105",
     "Dealer",
     "https://9to5seating.com/warranty/",
     "https://9to5seating.com/"
@@ -9454,7 +9437,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "10 yr • 5 yr foam/fabric",
     "4445321",
     "Big & Tall ANSI/BIFMA X5.11 commercial chair reinforced for up to 500 lb with 5-inch thick molded foam seat and 10-year heavy-duty warranty.",
-    "https://9to5seating.com/",
+    "https://9to5seating.com/product-detail/?chair_id=105",
     "Dealer",
     "https://9to5seating.com/warranty/",
     "https://9to5seating.com/"
@@ -9471,7 +9454,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "Lifetime • 5 yr mesh",
     "4445331",
     "Versatile mesh-back task chair with rare ratchet back height adjustment, standard seat slider, and 300 lb rating (check WFH vs commercial warranty tier).",
-    "https://9to5seating.com/",
+    "https://9to5seating.com/product-detail/?chair_id=112",
     "Dealer",
     "https://9to5seating.com/warranty/",
     "https://9to5seating.com/"
@@ -9522,7 +9505,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "Lifetime • 12 yr 24/7 • 5 yr wear",
     "4445331",
     "Commercial task chair available in certified 3-shift 24/7 heavy-duty configurations; 5-year warranty on high-wear moving parts.",
-    "https://www.kimballinternational.com/",
+    "https://www.kimballinternational.com/product/joya.html",
     "Dealer",
     "https://www.kimballinternational.com/warranty",
     "https://www.kimballinternational.com/"
@@ -9607,7 +9590,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "12 yr • 2–5 yr upholstery",
     "5544223",
     "Distinctive 11-segment articulating torsion-spring backrest that conforms to spine curvature; custom dealer order in Canada.",
-    "https://www.rfmseating.com/",
+    "https://sdofficefurniture.com/products/rfm-verte-22111",
     "Dealer",
     "https://www.rfmseating.com/",
     "https://www.rfmseating.com/"
@@ -9624,7 +9607,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "12 yr",
     "5454223",
     "Narrow upper-shell posture task chair rated to 300 lb (400 lb Big & Tall option) with multi-tilt control and custom seat sizing.",
-    "https://www.rfmseating.com/",
+    "https://www.ergodirect.com/19598-rfm-carmel-executive-high-back-multi-function-ergonomic-chair.html",
     "Dealer",
     "https://www.rfmseating.com/",
     "https://www.rfmseating.com/"
@@ -9641,7 +9624,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "10 yr • multi-shift",
     "5455123",
     "ErgoGenesis 10-point posture control ergonomic chair with deeply contoured #7 seat pan and optional air lumbar; custom Canadian ergonomic dealer quote.",
-    "https://bodybilt.com/ergonomic-chairs/",
+    "https://www.officechairsusa.com/bodybilt-high-back-tasker/",
     "Dealer",
     "https://bodybilt.com/warranty/",
     "https://bodybilt.com/"
@@ -9726,7 +9709,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "10 yr limited",
     "4444451",
     "All-mesh commercial task chair with single-lever glide/tilt, 3D gel armrests, and 250–275 lb rating; available via Grand & Toy and Canadian resellers.",
-    "https://www.grandandtoy.com/",
+    "https://www.officedepot.com/a/products/510830/WorkPro-Quantum-9000-Series-Ergonomic-MeshMesh/",
     "Retail",
     "https://www.grandandtoy.com/",
     "https://www.grandandtoy.com/"
@@ -9743,7 +9726,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "10 yr limited",
     "3334441",
     "Budget commercial synchro-tilt mesh task chair rated 250–275 lb with 10-year limited warranty; lacks seat depth slider.",
-    "https://www.grandandtoy.com/",
+    "https://www.officedepot.com/a/products/139604924/WorkPro-1000-Series-Mesh-Mid-Back/",
     "Retail",
     "https://www.grandandtoy.com/",
     "https://www.grandandtoy.com/"
@@ -9760,7 +9743,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "10 yr limited",
     "5354454",
     "Ergohuman-style aluminum-frame full-mesh task chair with 4D arms, seat slider, and adjustable headrest; check Canadian stock.",
-    "https://www.grandandtoy.com/",
+    "https://www.officedepot.com/a/products/9702132/WorkPro-12000-Series-Ergonomic-MeshFabric-Mid/",
     "Retail",
     "https://www.grandandtoy.com/",
     "https://www.grandandtoy.com/"
@@ -9777,7 +9760,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "10 yr limited",
     "2323311",
     "Staples Canada Big & Tall bonded leather executive chair rated up to 400 lb with Smart Layers memory foam/coil cushions; warm and limited adjustment.",
-    "https://www.staples.ca/search?query=Serta+Smart+Layers+Hensley",
+    "https://www.staples.ca/products/1867850-en-serta-smart-layers-hensley-big-and-tall-executive-chair-brown",
     "Retail",
     "https://www.staples.ca/",
     "https://www.staples.ca/"
@@ -9794,7 +9777,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "10 yr limited",
     "3434421",
     "Staples Canada fabric task chair with TEMPUR memory foam seat cushion and contoured back; rated to 250 lb.",
-    "https://www.staples.ca/",
+    "https://www.staples.com/tempur-pedic-ergonomic-fabric-swivel-computer-and-desk-chair-black-tp6400-blk/product_2724237",
     "Retail",
     "https://www.staples.ca/",
     "https://www.staples.ca/"
@@ -9811,7 +9794,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "10 yr parts • 1–3 yr cover",
     "2323411",
     "Bonded leather ComfortCore executive chair with fixed loop arms; check upholstery wear warranty versus 10-year structural parts coverage.",
-    "https://www.wayfair.ca/",
+    "https://www.bestbuy.com/product/la-z-boy-bradley-bonded-leather-executive-chair-roasted-chestnut-44762-roast-chestnut/JXG6XLHH3X/sku/11047711",
     "Retail",
     "https://www.la-z-boy.com/",
     "https://www.wayfair.ca/"
@@ -9828,7 +9811,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "10 yr parts • 1–3 yr cover",
     "2323311",
     "Big & Tall bonded leather executive chair rated 350–400 lb with plush layered cushions; warm bonded leather and fixed wood/padded arms.",
-    "https://www.wayfair.ca/",
+    "https://www.wayfair.ca/furniture/pdp/la-z-boy-delano-big-tall-executive-office-chair-ergonomic-mid-back-with-body-pillow-lumbar-support-comfortcore-with-memory-foam-cushion-mahogany-wood-arms-and-swivel-base-bonded-leather-lz1350.html",
     "Retail",
     "https://www.la-z-boy.com/",
     "https://www.wayfair.ca/"
@@ -9845,7 +9828,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "10 yr parts • 1–3 yr cover",
     "2323311",
     "Heavy-duty 400 lb Big & Tall executive office chair with deep body pillows; limited ergonomic controls and warm surface.",
-    "https://www.wayfair.ca/",
+    "https://www.walmart.com/ip/La-Z-Boy-Big-and-Tall-Trafford-Executive-Office-Chair-with-AIR-Lumbar-Brown/728492079",
     "Retail",
     "https://www.la-z-boy.com/",
     "https://www.wayfair.ca/"
@@ -9862,7 +9845,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "10 yr parts • 1–3 yr cover",
     "2323311",
     "Mid-tier bonded leather executive swivel chair with layered pillows and ComfortCore seat; residential warranty terms apply.",
-    "https://www.wayfair.ca/",
+    "https://www.staples.com/la-z-boy-arcadian-bonded-leather-executive-chair-black-60009/product_24398915",
     "Retail",
     "https://www.la-z-boy.com/",
     "https://www.wayfair.ca/"
@@ -10015,7 +9998,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "10 yr • 5 yr 24/7",
     "5555323",
     "Flokk Scandinavian high-back intensive/control-room ergonomic chair rated to 150 kg (330 lb) with inflatable lumbar pump and replaceable pads.",
-    "https://www.flokk.com/rh",
+    "https://hag-office.com/products/rh-logic-400",
     "Dealer",
     "https://store.flokk.com/global/en-gb",
     "https://www.flokk.com/global/"
@@ -10321,7 +10304,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "1 yr limited",
     "3332433",
     "Budget COLAMY Canada mesh-back chair rated 250–300 lb with 3D arms and adjustable headrest; short 1-year warranty.",
-    "https://colamyhome.ca/",
+    "https://www.walmart.com/ip/15897952592",
     "Direct",
     "https://colamyhome.ca/pages/warranty-information",
     "https://colamyhome.ca/"
@@ -10338,7 +10321,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "1 yr limited",
     "4342434",
     "Korean mesh back with wave-spring cushioned seat, 4D arms, seat slider, 4-position tilt lock, adjustable headrest, and 300 lb BIFMA rating.",
-    "https://colamyhome.ca/",
+    "https://www.amazon.com/dp/B0DNYRFCBC",
     "Direct",
     "https://colamyhome.ca/pages/warranty-information",
     "https://colamyhome.ca/"
@@ -10355,7 +10338,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "2 yr",
     "3332433",
     "Entry ProtoArc mesh-back chair with thick spring-foam cushion and adjustable headrest; lower 220 lb weight limit.",
-    "https://www.protoarc.com/collections/ergonomic-chairs",
+    "https://vendaporto.com/item/obj56_office_chair_protoarc_ec100_ergonomic_black/",
     "Direct",
     "https://www.protoarc.com/pages/warranty-policy",
     "https://www.protoarc.com/"
@@ -10389,7 +10372,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "5 yr",
     "4344534",
     "Budget Amazon Canada double-layer S-mesh back chair with 2D adjustable headrest, seat depth slider, 330 lb BIFMA/EN1335 rating, and 5-year warranty.",
-    "https://www.holludleoffice.com/",
+    "https://holludleoffice.com/en-us/products/holludle-ergonomic-office-chair-v-chair",
     "Direct / retail",
     "https://www.holludleoffice.com/",
     "https://www.holludleoffice.com/"
@@ -10406,7 +10389,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "1 yr limited",
     "2322541",
     "Budget all-mesh seat-and-back task chair with flip-up armrests and tilt lock; check Canadian retailer warranty and seat-frame edge comfort.",
-    "https://www.modway.com/collections/office-chairs",
+    "https://modway.com/products/edge-mesh-office-chair",
     "Retail",
     "https://www.modway.com/",
     "https://www.modway.com/"
@@ -10423,7 +10406,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "3 yr limited",
     "4443433",
     "Popular budget synchro-tilt mesh-back chair with seat depth slider, 3D arms, adjustable headrest, and 275 lb BIFMA rating (also sold without headrest).",
-    "https://www.newegg.ca/",
+    "https://www.flexispot.com/adjustable-ergonomic-mesh-executive-chair-mellet",
     "Retail",
     "https://www.newegg.ca/",
     "https://www.newegg.ca/"
@@ -10440,7 +10423,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "3 yr",
     "4343454",
     "Full 3D wave-mesh chair with independent dynamic lumbar tracking, 60° flip-up rotating arms, adjustable headrest, and 140° recline.",
-    "https://hbada.com/",
+    "https://hbada.com/products/hbada-p2-max-ergonomic-office-chair",
     "Direct",
     "https://hbada.com/pages/warranty-service",
     "https://hbada.com/"
@@ -10457,7 +10440,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "3 yr",
     "4343454",
     "HBADA P2 full-mesh variant adding a pull-out footrest alongside dynamic lumbar tracking, 360° flip-up arms, and adjustable headrest.",
-    "https://hbada.com/",
+    "https://hbada.com/products/hbada-p2-ultra-ergonomic-office-chair",
     "Direct",
     "https://hbada.com/pages/warranty-service",
     "https://hbada.com/"
@@ -10474,7 +10457,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "3 yr",
     "4343454",
     "Step-up Sihoo Canada full-mesh ergonomic chair with 4D arms, seat depth slider, height/depth lumbar, and adjustable headrest.",
-    "https://ca.sihoo.com/",
+    "https://wholesale.sihoo.com/products/v1-high-back-office-chair/",
     "Direct",
     "https://ca.sihoo.com/pages/warranty-policy",
     "https://ca.sihoo.com/"
@@ -10491,7 +10474,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "3 yr",
     "4343454",
     "Mid-tier Sihoo full-mesh chair with split adaptive lumbar tracking, 3D arms, and adjustable headrest; 3-year Sihoo Canada warranty.",
-    "https://ca.sihoo.com/",
+    "https://wholesale.sihoo.com/products/m90/",
     "Direct",
     "https://ca.sihoo.com/pages/warranty-policy",
     "https://ca.sihoo.com/"
@@ -10542,7 +10525,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "2 yr",
     "3333413",
     "Entry racing-style gaming chair with PU leather/suede upholstery and removable head/lumbar pillows; verify cross-border shipping to Canada.",
-    "https://boulies.com/collections/gaming-chairs",
+    "https://www.tomsguide.com/gaming/gaming-peripherals/boulies-ninja-pro-review",
     "Direct",
     "https://boulies.com/pages/warranty",
     "https://boulies.com/"
@@ -10559,7 +10542,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "3 yr • 5 yr ext.",
     "4444313",
     "Secretlab Canada flagship featuring softer NanoGen hybrid leatherette, NanoFoam composite cushion, 4-way L-ADAPT lumbar, and magnetic head pillow (S/R/XL).",
-    "https://secretlabchairs.ca/pages/titan-evo-2022-series",
+    "https://secretlabchairs.ca/pages/nanogen",
     "Direct",
     "https://secretlabchairs.ca/pages/warranty-terms",
     "https://secretlabchairs.ca/"
@@ -10610,7 +10593,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "2 yr",
     "3343313",
     "EPU synthetic leather gaming chair with aluminum base, 90–155° recline, 4D arms, and 299 lb rating; sold at Canadian PC retailers.",
-    "https://www.asus.com/ca-en/accessories/apparel-bags-and-gear/gear/",
+    "https://rog.asus.com/ca-en/apparel-bags-gear/gear/rog-chariot-x-core-wide/",
     "Retail",
     "https://www.asus.com/ca-en/support/warranty/",
     "https://www.asus.com/ca-en/"
@@ -10627,7 +10610,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "2 yr",
     "3333423",
     "Budget wide-seat fabric (or perforated leatherette) gaming/desk chair with 90–160° recline; widely stocked at Best Buy and Canada Computers.",
-    "https://www.corsair.com/ca/en/c/gaming-furniture/gaming-chairs",
+    "https://www.corsair.com/ca/en/p/gaming-chairs/cf-9010051-ww/tc100-relaxed-gaming-chair-fabric-black-black-cf-9010051-ww",
     "Retail",
     "https://help.corsair.com/hc/en-us/articles/360033067832-Warranty-Corsair-Limited-Warranty",
     "https://www.corsair.com/ca/en/"
@@ -10644,7 +10627,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "2 yr",
     "3343423",
     "Breathable soft-cloth gaming/office chair with 4D arms, 90–170° recline, and 264 lb capacity; narrow racing bolsters may feel snug for wider hips.",
-    "https://www.corsair.com/ca/en/c/gaming-furniture/gaming-chairs",
+    "https://www.corsair.com/ca/en/p/gaming-chairs/cf-9010058-ww/t3-rush-fabric-gaming-chair-2023-grey-white-cf-9010058-ww",
     "Retail",
     "https://help.corsair.com/hc/en-us/articles/360033067832-Warranty-Corsair-Limited-Warranty",
     "https://www.corsair.com/ca/en/"
@@ -10678,7 +10661,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "2 yr",
     "4443323",
     "Hybrid silhouette blending HERO lumbar dial and sleeker bolsters; available in breathable TX fabric or PU leather with 330 lb rating.",
-    "https://noblechairs.com/collections/legend-series",
+    "https://noblechairs.com/products/legend-tx-anthracite",
     "Retail",
     "https://www.noblechairs.com/",
     "https://www.noblechairs.com/"
@@ -10763,7 +10746,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "Lifetime frame • 2 yr parts",
     "4343353",
     "All-mesh DXRacer Canada gaming/office chair with rail-mounted adjustable lumbar, 135° recline, and magnetic head cushion.",
-    "https://www.dxracer.ca/",
+    "https://www.dxracer.com/specifications/gaming-chairs/air",
     "Direct",
     "https://www.dxracer.ca/",
     "https://www.dxracer.ca/"
@@ -10780,7 +10763,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "Lifetime frame • 2–5 yr parts",
     "4444314",
     "DXRacer Canada modular office/gaming hybrid with integrated 4D lumbar dial, swappable seat cushion, and height-adjustable headrest.",
-    "https://www.dxracer.ca/",
+    "https://www.dxracer.com/specifications/gaming-chairs/master",
     "Direct",
     "https://www.dxracer.ca/",
     "https://www.dxracer.ca/"
@@ -10797,7 +10780,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "Lifetime frame • 2–5 yr parts",
     "4444313",
     "DXRacer Canada executive/gaming chair with built-in 2D lumbar adjustment and magnetic memory foam head pillow.",
-    "https://www.dxracer.ca/",
+    "https://www.dxracer.ca/pages/gaming-chairs/craft",
     "Direct",
     "https://www.dxracer.ca/",
     "https://www.dxracer.ca/"
@@ -10814,7 +10797,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "10 yr frame • 5 yr parts",
     "3344313",
     "XL & Tall perforated PU leather chair rated to 330 lb with 180° recline, aluminum base, and 76mm casters.",
-    "https://www.bestbuy.ca/en-ca/search?search=AKRacing+Masters+Pro",
+    "https://www.newegg.ca/black-akracing-ak-pro-bk-chair/p/N82E16826930047",
     "Retail",
     "https://www.bestbuy.ca/en-ca/search?search=AKRacing",
     "https://www.bestbuy.ca/en-ca/search?search=AKRacing"
@@ -10831,7 +10814,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "10 yr frame • 5 yr parts",
     "3344423",
     "Breathable polyester fabric gaming/office chair rated to 330 lb with 180° recline and 5-year parts warranty; sold at Best Buy and Walmart Canada.",
-    "https://www.bestbuy.ca/en-ca/search?search=AKRacing+Core+EX",
+    "https://www.visions.ca/akracing-core-series-ex-gaming-chair-black",
     "Retail",
     "https://www.bestbuy.ca/en-ca/search?search=AKRacing",
     "https://www.bestbuy.ca/en-ca/search?search=AKRacing"
