@@ -1,4 +1,4 @@
-// Extracted from MadCuzDev/chair-comparison and expanded with verified Canadian listings (636 chairs & configurations)
+// Extracted from MadCuzDev/chair-comparison and expanded with verified Canadian listings (637 chairs & configurations)
 // Tuple format:
 // [0] name, [1] price (CAD), [2] seat/back, [3] recline lock, [4] lumbar,
 // [5] arms, [6] headrest, [7] seat depth, [8] warranty, [9] 7-digit base ratings,
@@ -2423,17 +2423,17 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Razer Fujin Pro",
-    "1299.99",
+    "599.99",
     "Mesh",
-    "Check",
+    "Steps",
     "Height + depth",
     "4D",
     "Yes",
     "Slide",
     "Up to 5 yr • mesh 1 yr",
-    "5433354",
-    "Staples Canada item 3109365. Confirm mesh tension and edge comfort. Confirm recline controls.",
-    "https://www.staples.ca/products/3109365-en-razer-fujin-pro-mesh-gaming-chair",
+    "5443454",
+    "Best Buy Canada item 17630651 ($599.99 CAD sale). Aluminum alloy frame, 4-position synchro-tilt lock (up to 130°), 2D lumbar, 4D arms, seat slide, and 3D adjustable headrest; 300 lb rating. Best for 5'7\"–6'6\"; firm mesh seat edge; 1-yr mesh / 5-yr frame warranty.",
+    "https://www.bestbuy.ca/en-ca/product/razer-fujin-pro-ergonomic-mesh-gaming-chair-black/17630651",
     "Check with seller",
     "https://www.razer.com/ca-en/gaming-chairs/razer-fujin-pro",
     ""
@@ -10835,5 +10835,22 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "Retail",
     "https://cougargaming.com/support/warranty/",
     "https://cougargaming.com/"
+  ],
+  [
+    "ASUS ROG Destrier Core",
+    "539.99",
+    "Mesh",
+    "Steps",
+    "Height + depth",
+    "3D + 360° + 14 cm lift",
+    "Yes",
+    "Slide",
+    "1 yr limited",
+    "4432454",
+    "Canada Computers item 287914 ($539.99 CAD sale, reg. $949.99). Nylon-frame Core edition (no acoustic hood). Full breathable mesh, 3-position tilt lock (90°/112°/125°), height + depth lumbar, seat slide, 360° 3D arms with 14 cm lift (no width adjust), and adjustable headrest; 300 lb rating. Short 1-yr ASUS warranty.",
+    "https://www.canadacomputers.com/en/gaming-chair/287914/asus-rog-destrier-core-ergo-gaming-chair-black-mesh-sl400c-rog-destrier-core-bk-ww-.html",
+    "Check with seller",
+    "https://www.asus.com/support/warranty-status-inquiry/",
+    ""
   ]
 ];

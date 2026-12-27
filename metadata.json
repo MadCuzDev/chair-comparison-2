@@ -1,6 +1,6 @@
 {
   "name": "Canadian Office Chair Comparison",
-  "description": "Interactive comparison of 636 Canadian office chairs and configurations with customizable fit weights, rating range filters, personal points, and side-by-side specs.",
+  "description": "Interactive comparison of 637 Canadian office chairs and configurations with customizable fit weights, rating range filters, personal points, and side-by-side specs.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
