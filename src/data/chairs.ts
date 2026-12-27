@@ -1,4 +1,4 @@
-// Extracted from MadCuzDev/chair-comparison and expanded with verified Canadian listings (637 chairs & configurations)
+// Extracted from MadCuzDev/chair-comparison and expanded with verified Canadian listings (636 chairs & configurations)
 // Tuple format:
 // [0] name, [1] price (CAD), [2] seat/back, [3] recline lock, [4] lumbar,
 // [5] arms, [6] headrest, [7] seat depth, [8] warranty, [9] 7-digit base ratings,
@@ -230,16 +230,16 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "ergoCentric sCentric Hybrid",
-    "1250",
+    "999.99",
     "Foam/mesh",
-    "Check",
+    "Synchro",
     "Back height",
-    "Adjustable",
+    "360° swivel",
     "Yes",
     "Slide",
     "12 yr limited",
     "4434445",
-    "Staples lists tilt lock but does not specify every angle.",
+    "Currently $999.99 CAD on Staples.ca (reg. $1,249.99). Includes patented 3-pivot adjustable headrest, 5 in infinite back height adjustment, 360° swivel arms, seat slider, and synchro tilt; 280 lb rating.",
     "https://www.staples.ca/products/3070810-en-gry-mattr-ergocentric-scentric-hybrid-task-chair-black",
     "Service • warranty form",
     "https://www.staples.ca/products/3070810-en-gry-mattr-ergocentric-scentric-hybrid-task-chair-black",
@@ -7857,23 +7857,6 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
     "5555442",
     "Staples Canada exclusive co-developed with ergoCentric. Patented 5 in infinite back height adjustment, airflow-molded elastomeric mesh back, 280 lb rating.",
     "https://www.staples.ca/products/3070812-en-gry-mattr-ergocentric-aircentric-3-task-chair-standard-seat-black",
-    "Service • ergoCentric warranty",
-    "https://www.ergocentric.com/resources/warranty/",
-    "https://www.ergocentric.com/resources/warranty/warranty-claim-form/"
-  ],
-  [
-    "Gry Mattr + ergoCentric sCentric Hybrid",
-    "650–730",
-    "Foam/mesh",
-    "Any",
-    "Height + dual-curve",
-    "360° swivel",
-    "Option",
-    "Slide",
-    "12 yr",
-    "5555442",
-    "Staples Canada co-branded ergoCentric hybrid task chair. Free-float synchro tilt with infinite lock, 5 in back height adjustment, 280 lb rating.",
-    "https://www.staples.ca/products/3070810-en-gry-mattr-ergocentric-scentric-hybrid-task-chair-black",
     "Service • ergoCentric warranty",
     "https://www.ergocentric.com/resources/warranty/",
     "https://www.ergocentric.com/resources/warranty/warranty-claim-form/"
