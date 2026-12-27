@@ -43,7 +43,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "ergoCentric tCentric All Mesh",
-    "1680–1762",
+    "1187+",
     "Mesh",
     "Any",
     "Air option",
@@ -60,7 +60,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "ergoCentric tCentric Hybrid",
-    "1370–1550",
+    "961+",
     "Foam/mesh",
     "Any",
     "Air option",
@@ -77,7 +77,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Branch Ergonomic Pro",
-    "678",
+    "599",
     "Foam/mesh",
     "Steps?",
     "Removable, height + depth",
@@ -145,7 +145,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "ergoCentric airCentric 2",
-    "1365",
+    "815.10",
     "Vented foam",
     "Any",
     "Back height, air option",
@@ -196,7 +196,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Desky Contourra",
-    "799+",
+    "649+",
     "Mesh",
     "Steps",
     "Dynamic adjustable",
@@ -281,7 +281,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "LiberNovo Omni SE",
-    "1162",
+    "969",
     "Padded",
     "Steps?",
     "Manual 40 mm",
@@ -349,7 +349,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Haworth Zody Executive",
-    "—",
+    "1108",
     "Foam/mesh",
     "Limit",
     "Asymmetric option",
@@ -366,7 +366,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Herman Miller Mirra 2",
-    "—",
+    "2481+",
     "Mesh",
     "Limit",
     "Adjustable option",
@@ -383,7 +383,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Steelcase Amia · refurbished",
-    "350–620",
+    "620–680",
     "Foam",
     "Upright",
     "Height",
@@ -400,7 +400,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "FlexiSpot C7",
-    "400–600",
+    "379.99–529.99",
     "Varies",
     "Check",
     "Dynamic",
@@ -417,7 +417,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "FlexiSpot C7 Max",
-    "400–600",
+    "499.99–649.99",
     "Varies",
     "Check",
     "Dynamic",
@@ -451,7 +451,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Steelcase Gesture + headrest",
-    "1619+",
+    "2159+",
     "Foam",
     "Limit",
     "Adaptive",
@@ -502,7 +502,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "LiberNovo Omni original",
-    "1000",
+    "1469",
     "Padded",
     "Steps?",
     "Powered 50 mm",
@@ -536,7 +536,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "ergoCentric airCentric 3",
-    "600–730",
+    "729.99",
     "Vented foam",
     "Check",
     "Back height",
@@ -553,7 +553,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Haworth Soji",
-    "—",
+    "844",
     "Foam/mesh",
     "Upright",
     "Option",
@@ -570,7 +570,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "LiberNovo Omni Gen",
-    "1433",
+    "1469",
     "Padded",
     "Steps?",
     "Powered 50 mm",
@@ -587,7 +587,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "LiberNovo Omni Pro",
-    "1439+",
+    "1579+",
     "Ventilated",
     "Steps?",
     "Powered",
@@ -604,7 +604,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "FlexiSpot C7 Morpher",
-    "650",
+    "699.99–879.99",
     "Varies",
     "Check",
     "Dynamic",
@@ -689,7 +689,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Desky CoilFlex",
-    "499+",
+    "449+",
     "Foam/mesh",
     "Check",
     "Adaptive adjustable",
@@ -706,7 +706,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Herman Miller Embody",
-    "2470",
+    "3405+",
     "Suspension",
     "Limit",
     "BackFit",
@@ -757,7 +757,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Haworth Very",
-    "1395",
+    "1240",
     "Foam/mesh",
     "Check",
     "Height option",
@@ -791,7 +791,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Anthros",
-    "—",
+    "2868",
     "Padded",
     "Check",
     "Pelvic + upper",
@@ -808,7 +808,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Staples Hyken",
-    "249.99",
+    "319.99–349.99",
     "Mesh",
     "Steps",
     "Pronounced lumbar",
@@ -825,7 +825,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "LiberNovo Maxis Manual",
-    "1119+",
+    "1349+",
     "Padded",
     "Steps?",
     "Manual",
@@ -842,7 +842,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "LiberNovo Maxis Electric",
-    "1319+",
+    "1739+",
     "Padded",
     "Steps?",
     "Powered",
@@ -859,7 +859,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "LiberNovo Maxis Airflow",
-    "1701+",
+    "2039+",
     "Ventilated",
     "Steps?",
     "Powered",
@@ -876,7 +876,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "LiberNovo Omni OC1 · Costco",
-    "—",
+    "1299.99",
     "Padded",
     "Steps?",
     "Powered",
@@ -927,7 +927,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Sihoo Doro C300 Pro V2",
-    "630+",
+    "629.99+",
     "Mesh",
     "Check",
     "Adjustable",
@@ -961,7 +961,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Global Tritek Ergo 7472-3",
-    "955",
+    "1370",
     "Foam",
     "Any*",
     "Depth",
@@ -995,7 +995,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Desky Vanguard Gaming Chair",
-    "599–749",
+    "489–539",
     "Mesh",
     "Steps",
     "Extension + rotation",
@@ -1012,7 +1012,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Desky Adjustable High Back Mesh Chair",
-    "399",
+    "299",
     "Mesh",
     "Check",
     "Adjustable",
@@ -1029,7 +1029,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Desky Echo Modern Office Chair",
-    "449–499",
+    "429–449",
     "Mesh",
     "Check",
     "Fixed",
@@ -1046,7 +1046,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Desky Elite Ergonomic Chair",
-    "519+",
+    "419+",
     "Foam/mesh",
     "Check",
     "Depth",
@@ -1063,7 +1063,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Desky Sereno Ergonomic Office Task Chair",
-    "499+",
+    "449+",
     "Foam/mesh",
     "Check",
     "Adjustable",
@@ -1080,7 +1080,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Desky Pivot Ergonomic Office Task Chair",
-    "649+",
+    "469+",
     "Foam/mesh",
     "Check",
     "Adjustable",
@@ -1097,7 +1097,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Desky Pulse Supportive Desk Chair",
-    "449–599",
+    "369–519",
     "Foam/mesh",
     "Check",
     "Adjustable",
@@ -1114,7 +1114,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Desky Pro+ Ergonomic Chair",
-    "699",
+    "499",
     "Foam/mesh",
     "Check",
     "Adjustable",
@@ -1131,7 +1131,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Desky Evoque Low Back Office Chair",
-    "299+",
+    "279+",
     "Foam/mesh",
     "Upright",
     "Fixed",
@@ -1148,7 +1148,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Desky Pinnacle Executive Office Chair",
-    "599",
+    "499",
     "Foam/mesh",
     "Check",
     "Adjustable",
@@ -1420,7 +1420,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Autonomous ErgoChair Ultra 2 · With headrest",
-    "649",
+    "599",
     "Foam/mesh",
     "Check",
     "Flexible TPE",
@@ -1471,7 +1471,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Staples Dexley",
-    "—",
+    "169.99–329.99",
     "Mesh",
     "Check",
     "Adjustable",
@@ -1505,7 +1505,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Steelcase Series 1",
-    "692.44",
+    "659+",
     "Foam/mesh",
     "Limit",
     "Adjustable",
@@ -1607,7 +1607,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Herman Miller Cosm · High Back",
-    "2950+",
+    "2950",
     "Mesh",
     "Auto",
     "Adaptive",
@@ -1624,7 +1624,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Steelcase Series 2",
-    "949.60",
+    "899+",
     "Foam/mesh",
     "Upright",
     "Height",
@@ -1641,7 +1641,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Knoll Generation",
-    "2515",
+    "2780",
     "Foam/elastomer",
     "Limit",
     "Flexible back",
@@ -1658,7 +1658,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Humanscale Diffrient Smart",
-    "1463.25",
+    "1560.80",
     "Foam/mesh",
     "Auto",
     "Adaptive mesh",
@@ -1879,7 +1879,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "ProtoArc EC300",
-    "—",
+    "330",
     "Mesh",
     "Steps",
     "Check",
@@ -1964,7 +1964,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Vari Task Chair",
-    "—",
+    "479.20",
     "Foam/mesh",
     "Check",
     "Pivoting back",
@@ -1998,7 +1998,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Herman Miller Setu Side Chair",
-    "1510",
+    "1585",
     "Mesh",
     "Auto",
     "Flexible",
@@ -3392,7 +3392,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "HBADA E3 Pro",
-    "713",
+    "669",
     "Check seat / mesh",
     "Check",
     "Dynamic split",
@@ -3494,7 +3494,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "SIHOO B100",
-    "279.99",
+    "249.99",
     "Mesh",
     "Check",
     "Contoured",
@@ -3579,7 +3579,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "IKEA MATCHSPEL",
-    "199",
+    "249",
     "Padded/mesh",
     "Steps",
     "Built-in",
@@ -3698,7 +3698,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "FlexiSpot C7 Pro Max",
-    "599.99",
+    "599.99–779.99",
     "Mesh",
     "Steps",
     "Adaptive",
@@ -3868,7 +3868,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Humanscale Diffrient Smart Plus",
-    "1954.50",
+    "2084.80",
     "Padded/mesh",
     "Auto",
     "Adaptive",
@@ -3919,7 +3919,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Herman Miller Sayl",
-    "1790",
+    "1460+",
     "Foam/suspension",
     "Limit",
     "Option",
@@ -3936,7 +3936,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "TrueWellness Mesh",
-    "—",
+    "219.99",
     "Padded/mesh",
     "Check",
     "Yes",
@@ -3953,7 +3953,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "TygerClaw High Back · Costco 100829857",
-    "—",
+    "399.99",
     "Mesh",
     "Check",
     "Adjustable",
@@ -3970,7 +3970,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Align High Back",
-    "—",
+    "369.99",
     "Check seat / mesh",
     "Check",
     "Built-in",
@@ -3987,7 +3987,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "AndaSeat X-Air Mega",
-    "—",
+    "399.99",
     "Mesh",
     "Check",
     "Adjustable",
@@ -4004,7 +4004,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Sealy Lucky Mesh",
-    "—",
+    "101.99",
     "Check seat / mesh",
     "Check",
     "Yes",
@@ -4157,7 +4157,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Global Ibex MVL2823",
-    "475.15",
+    "447.20",
     "Mesh",
     "Any",
     "Height",
@@ -4174,7 +4174,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Global Ibex MVL2806",
-    "364.65",
+    "359.20",
     "Padded/mesh",
     "Check",
     "Adjustable",
@@ -4225,7 +4225,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Global G20 6007",
-    "1121.15",
+    "1135.20",
     "Padded/mesh",
     "Check",
     "Adjustable",
@@ -4242,7 +4242,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Nightingale IC2 7300",
-    "885.70",
+    "889.16",
     "Padded/mesh",
     "Any",
     "Height + depth",
@@ -4344,7 +4344,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Global Graphic 2738MB",
-    "514.25",
+    "524.25",
     "Padded/mesh",
     "Ends",
     "Check",
@@ -4361,7 +4361,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Offices to Go Wave OTG2110",
-    "372.25",
+    "382.25",
     "Padded/mesh",
     "Steps",
     "Check",
@@ -4446,7 +4446,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "EFFYDESK Grin",
-    "330",
+    "438",
     "Padded/mesh",
     "Check",
     "Yes",
@@ -4633,7 +4633,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Global Accord 2677-4",
-    "664",
+    "680.97",
     "Padded/mesh",
     "Check",
     "Check",
@@ -4769,7 +4769,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Global Ibex MVL2801",
-    "407.15",
+    "399.20",
     "Padded/mesh",
     "Steps",
     "Adjustable",
@@ -4786,7 +4786,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Global Ibex MVL2804",
-    "390.15",
+    "383.20",
     "Padded/mesh",
     "Check",
     "Adjustable",
@@ -4854,7 +4854,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Interion WB248623",
-    "279.95",
+    "349.95",
     "Padded/mesh",
     "Check",
     "Check",
@@ -4956,7 +4956,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Interion Armless WB695644BK",
-    "249.95",
+    "199.95",
     "Padded/mesh",
     "No lock",
     "Check",
@@ -4973,7 +4973,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Office Star ProGrid 92892-30",
-    "338.30",
+    "412.75",
     "Padded/mesh",
     "Check",
     "Built-in",
@@ -5058,7 +5058,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Herman Miller Setu Task",
-    "—",
+    "1325",
     "Check seat / mesh",
     "Auto",
     "Flexible",
@@ -5126,7 +5126,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Herman Miller Cosm · Mid Back",
-    "2712+",
+    "2712",
     "Mesh",
     "Auto",
     "Adaptive",
@@ -5143,7 +5143,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Herman Miller Cosm · Low Back",
-    "2086+",
+    "2086",
     "Mesh",
     "Auto",
     "Adaptive",
@@ -5160,7 +5160,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Humanscale Smart Ocean",
-    "1245",
+    "1328",
     "Padded/mesh",
     "Auto",
     "Adaptive",
@@ -5840,7 +5840,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Interion WB695942BK",
-    "805",
+    "689",
     "Padded/mesh",
     "Check",
     "Check",
@@ -6095,7 +6095,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Source CoolMesh Pro Plus + headrest",
-    "474",
+    "429",
     "Check seat / mesh",
     "Check",
     "Adjustable",
@@ -6129,7 +6129,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Source Lovan · armless",
-    "185",
+    "230",
     "Padded/mesh",
     "No lock",
     "Check",
@@ -6367,7 +6367,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "WorkSmart SPX61522-3",
-    "293.75",
+    "232.89",
     "Padded/mesh",
     "Check",
     "Adjustable",
@@ -6877,7 +6877,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Sunaofe Trace",
-    "713",
+    "489.99",
     "Mesh",
     "Steps",
     "Adjustable",
@@ -6894,7 +6894,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Allseating You · All Mesh",
-    "802.95",
+    "924.95",
     "Mesh",
     "Check",
     "Depth",
@@ -7455,7 +7455,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "AnthroDesk Ergonomic High-Back",
-    "279.99",
+    "349.99",
     "Foam/mesh",
     "Steps",
     "Check",
@@ -7489,7 +7489,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Costway Sectional High Back · footrest",
-    "164.99",
+    "174.99",
     "Foam/mesh",
     "Any",
     "Height",
@@ -7608,7 +7608,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Costway Magnetic Headrest High Back",
-    "219.99",
+    "259.99",
     "PVC",
     "Check",
     "Pillow",
@@ -7625,7 +7625,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Costway Mesh · 3D headrest",
-    "159.99",
+    "149.99",
     "Foam/mesh",
     "Check",
     "Adjustable",
@@ -7642,7 +7642,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Costway Swivel Task · two-axis lumbar",
-    "189.00",
+    "199",
     "Foam/mesh",
     "Check",
     "Height + depth",
@@ -7659,7 +7659,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Costway Gaming Task · retractable footrest",
-    "179.99",
+    "189.99",
     "Check",
     "Check",
     "Check",
@@ -7676,7 +7676,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Costway Big and Tall · five-position arms",
-    "319.99",
+    "320.99",
     "Faux leather",
     "Check",
     "Check",
@@ -7693,7 +7693,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Costway Home Office Mesh · 60° headrest",
-    "109.99",
+    "119.99",
     "Foam/mesh",
     "Check",
     "Height",
@@ -7846,7 +7846,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Gry Mattr + ergoCentric airCentric 3",
-    "650–730",
+    "729.99",
     "Foam/mesh",
     "Any",
     "Height + dual-curve",
@@ -7880,7 +7880,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Progressive Desk Apex Glyder",
-    "299.99–374.99",
+    "262.49",
     "Fabric/mesh",
     "Steps",
     "Height + depth",
@@ -7897,7 +7897,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Progressive Desk Ergo Glyder",
-    "174.99–249.99",
+    "174.99",
     "Fabric/mesh",
     "Steps",
     "Height + depth",
@@ -7982,7 +7982,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Bayside Furnishings Metrex IV · Costco",
-    "200–270",
+    "99.99–124.99",
     "Mesh",
     "Check",
     "Fixed",
@@ -8033,7 +8033,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "HÅG Capisco 8106",
-    "1150–1450+",
+    "959.20",
     "Fabric",
     "Ends",
     "Contour",
@@ -8288,7 +8288,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Secretlab TITAN Evo · SoftWeave Plus",
-    "649–749+",
+    "654–829",
     "Fabric",
     "Steps",
     "Height + depth",
@@ -8305,7 +8305,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Secretlab TITAN Evo · NEO Hybrid Leatherette",
-    "629–729+",
+    "654–829",
     "Leatherette",
     "Steps",
     "Height + depth",
@@ -8322,7 +8322,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "AndaSeat X-Air",
-    "299–399",
+    "286",
     "Mesh",
     "Steps",
     "Dynamic",
@@ -8339,7 +8339,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "AndaSeat Kaiser 3",
-    "500–650",
+    "699.99–799.99",
     "Fabric",
     "Steps",
     "Height + depth",
@@ -8356,7 +8356,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "AndaSeat Kaiser 4",
-    "600–750",
+    "799.99",
     "Leatherette",
     "Steps",
     "Height + depth",
@@ -8373,7 +8373,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Boulies EP200",
-    "330–430",
+    "344",
     "Foam/mesh",
     "Steps",
     "Height + depth",
@@ -8390,7 +8390,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Boulies EP460",
-    "410–510",
+    "430",
     "Hybrid mesh",
     "Steps",
     "Adjustable",
@@ -8407,7 +8407,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Boulies Master Series",
-    "500–630",
+    "531",
     "Fabric",
     "Steps",
     "Height + depth",
@@ -8424,7 +8424,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Blacklyte Athena Pro",
-    "559–649",
+    "559–699",
     "Fabric",
     "Steps",
     "Height + depth",
@@ -8441,7 +8441,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Blacklyte Kraken Pro",
-    "639–769",
+    "639–819",
     "Leatherette",
     "Steps",
     "Air / floating",
@@ -8526,7 +8526,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "ThunderX3 XTC Mesh",
-    "600–766",
+    "556",
     "Mesh",
     "Steps",
     "Dynamic",
@@ -8577,7 +8577,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Mavix M5",
-    "760+",
+    "796",
     "Mesh",
     "Steps",
     "Dynamic (DVL)",
@@ -8594,7 +8594,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Mavix M7",
-    "1060+",
+    "1115",
     "Foam/mesh",
     "Steps",
     "Dynamic (DVL)",
@@ -8611,7 +8611,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Mavix M9",
-    "1360+",
+    "1433",
     "Foam/mesh",
     "Steps",
     "Dynamic (DVL)",
@@ -8679,7 +8679,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "CoreChair Classic",
-    "1400–1500+",
+    "1284",
     "Fabric",
     "Auto",
     "Pelvic stabilizer",
@@ -8696,7 +8696,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "CoreChair Tango",
-    "900–950",
+    "753",
     "Fabric",
     "Auto",
     "Pelvic stabilizer",
@@ -8713,7 +8713,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "LIFEFORM Ultimate Executive",
-    "1600–2200+",
+    "2695+",
     "Foam",
     "Any",
     "Custom contour",
@@ -8849,7 +8849,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Source CoolMesh Basic",
-    "250–300+",
+    "165+",
     "Fabric/mesh",
     "Ends",
     "Ratchet back",
@@ -9087,7 +9087,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Herman Miller Celle · refurbished",
-    "350–450",
+    "466–517",
     "Suspension",
     "Limit",
     "Adjustable option",
@@ -9104,7 +9104,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Herman Miller Zeph",
-    "795–1065+",
+    "1030+",
     "Polymer",
     "Auto",
     "Kinematic shell",
@@ -9342,7 +9342,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Eurotech Vera",
-    "550–750",
+    "696",
     "Fabric/mesh",
     "Steps",
     "Height + depth",
@@ -9359,7 +9359,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Eurotech iOO (Ergohuman XTREME)",
-    "750–950",
+    "1247",
     "Mesh",
     "Any",
     "Ratchet back",
@@ -9597,7 +9597,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "RFM Seating Carmel",
-    "1000–1500+",
+    "1276",
     "Foam",
     "Any",
     "Thoracic ridge",
@@ -9614,7 +9614,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "BodyBilt J2507",
-    "2500–3500+",
+    "3013",
     "Foam",
     "Any",
     "Air option",
@@ -9631,7 +9631,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "X-Chair X3 ATR Management",
-    "1350–1550+",
+    "1405",
     "Foam/mesh",
     "Any",
     "Dynamic (DVL)",
@@ -9648,7 +9648,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "X-Chair X4 Leather Executive",
-    "1700–2000+",
+    "1720+",
     "Leather",
     "Any",
     "Dynamic (DVL)",
@@ -9665,7 +9665,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Branch Softside",
-    "300–350+",
+    "379+",
     "Fabric",
     "Steps",
     "Integrated",
@@ -9682,7 +9682,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "UPLIFT Desk Pursuit",
-    "630–690",
+    "716",
     "Fabric/mesh",
     "Steps",
     "Adjustable",
@@ -9699,7 +9699,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "WorkPro Quantum 9000",
-    "450–550",
+    "717",
     "Mesh",
     "Steps",
     "Height back",
@@ -9716,7 +9716,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "WorkPro 1000 Series",
-    "270–410",
+    "258",
     "Mesh",
     "Steps",
     "Fixed",
@@ -9733,7 +9733,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "WorkPro 12000 Series",
-    "450–650+",
+    "430",
     "Mesh",
     "Any",
     "Dynamic",
@@ -9988,7 +9988,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "RH Logic 400",
-    "—",
+    "4659",
     "Foam",
     "Any",
     "Air pump",
@@ -10226,7 +10226,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Autonomous Kinn Chair",
-    "420–550",
+    "644",
     "Suspension",
     "Steps",
     "Flexible TPE",
@@ -10260,7 +10260,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "OdinLake Ergo MAX 747 (O2)",
-    "1020–1060",
+    "1075–1118",
     "Mesh",
     "Steps",
     "Dynamic 3-section",
@@ -10345,7 +10345,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "ProtoArc EC200",
-    "260–310",
+    "273",
     "Fabric/mesh",
     "Steps",
     "Height + depth",
@@ -10362,7 +10362,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Holludle Ergonomic Mesh",
-    "150–200",
+    "230",
     "Fabric/mesh",
     "Steps",
     "Adaptive",
@@ -10379,7 +10379,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Modway Edge All-Mesh",
-    "190–230",
+    "141–270",
     "Mesh",
     "Ends",
     "Fixed",
@@ -10413,7 +10413,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "HBADA P2 Max",
-    "399–629",
+    "407–476",
     "Mesh",
     "Steps",
     "Dynamic",
@@ -10430,7 +10430,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "HBADA P2 Ultra",
-    "469–679",
+    "476",
     "Mesh",
     "Steps",
     "Dynamic",
@@ -10481,7 +10481,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Boulies Master Max",
-    "630–690",
+    "531–631",
     "Fabric",
     "Steps",
     "Depth dial",
@@ -10532,7 +10532,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Secretlab TITAN Evo NanoGen",
-    "750–900+",
+    "950+",
     "Leatherette",
     "Steps",
     "Height + depth",
@@ -10549,7 +10549,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Razer Iskur V2",
-    "750–950",
+    "899.99",
     "Leatherette",
     "Steps",
     "6D Adaptive",
@@ -10566,7 +10566,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Razer Enki",
-    "400–650",
+    "629.99–1029.98",
     "Leatherette",
     "Steps",
     "Static arch",
@@ -10600,7 +10600,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Corsair TC100 Relaxed",
-    "220–270",
+    "229.99–364.99",
     "Fabric",
     "Steps",
     "Pillow",
@@ -10617,7 +10617,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Corsair T3 RUSH (2023)",
-    "300–450",
+    "444.99",
     "Fabric",
     "Steps",
     "Memory pillow",
@@ -10634,7 +10634,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Noblechairs HERO",
-    "500–840",
+    "430",
     "Leatherette",
     "Steps",
     "Depth dial",
@@ -10651,7 +10651,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Noblechairs LEGEND",
-    "500–650+",
+    "646",
     "Fabric",
     "Steps",
     "Depth dial",
@@ -10668,7 +10668,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Noblechairs EPIC",
-    "629.99–939",
+    "646",
     "Leatherette",
     "Steps",
     "Pillow",
@@ -10685,7 +10685,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Vertagear SL5800",
-    "420–500+",
+    "603",
     "Leatherette",
     "Steps",
     "ContourMax",
@@ -10702,7 +10702,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Vertagear PL4800",
-    "529.99–579.99",
+    "760",
     "Fabric",
     "Steps",
     "ContourMax",
@@ -10719,7 +10719,7 @@ export const RAW_CHAIRS: readonly RawChairTuple[] = [
   ],
   [
     "Vertagear Triigger 350",
-    "999+",
+    "1148",
     "Mesh",
     "Steps",
     "Adjustable",
