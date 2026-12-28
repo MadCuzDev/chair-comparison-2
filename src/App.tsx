@@ -73,6 +73,7 @@ export default function App() {
           weights={store.weights}
           weightSum={store.weightSum}
           onUpdateWeight={store.updateWeight}
+          onApplyPreset={store.applyWeightPreset}
           onResetWeights={store.resetWeightsOnly}
         />
 

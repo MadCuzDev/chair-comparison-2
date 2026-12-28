@@ -1,5 +1,5 @@
 import { RotateCcw, SlidersHorizontal, X } from 'lucide-react';
-import { DEFAULT_WEIGHTS, RATING_FIELDS } from '../utils/scoring';
+import { DEFAULT_WEIGHTS, RATING_FIELDS, WEIGHT_PRESETS } from '../utils/scoring';
 
 interface ScoringPanelProps {
   open: boolean;
@@ -7,6 +7,7 @@ interface ScoringPanelProps {
   weights: readonly number[];
   weightSum: number;
   onUpdateWeight: (index: number, value: number) => void;
+  onApplyPreset: (weights: readonly number[]) => void;
   onResetWeights: () => void;
 }
 
@@ -16,6 +17,7 @@ export function ScoringPanel({
   weights,
   weightSum,
   onUpdateWeight,
+  onApplyPreset,
   onResetWeights,
 }: ScoringPanelProps) {
   if (!open) return null;
@@ -40,7 +42,7 @@ export function ScoringPanel({
             </h2>
           </div>
           <p className="text-sm" style={{ color: 'var(--muted)' }}>
-            Tune how strongly each of the seven 1–5 ratings contributes to the Fit /100 score. Changes save automatically in this browser.
+            Pick a preset profile or tune how strongly each 1–5 rating contributes to the Fit /100 score. Changes save automatically in this browser.
           </p>
         </div>
 
@@ -76,6 +78,33 @@ export function ScoringPanel({
             <X className="h-4 w-4" />
           </button>
         </div>
+      </div>
+
+      {/* Curated Weight Presets */}
+      <div className="mt-4 flex flex-wrap items-center gap-2">
+        <span className="text-xs font-medium mr-1" style={{ color: 'var(--muted)' }}>
+          Presets:
+        </span>
+        {WEIGHT_PRESETS.map((preset) => {
+          const active = preset.weights.every((v, i) => v === weights[i]);
+          return (
+            <button
+              key={preset.id}
+              type="button"
+              title={preset.description}
+              aria-pressed={active}
+              onClick={() => onApplyPreset(preset.weights)}
+              className="rounded-lg border px-3 py-1.5 text-xs font-medium whitespace-nowrap shrink-0 transition-colors cursor-pointer"
+              style={{
+                backgroundColor: active ? 'var(--heading)' : 'var(--control)',
+                color: active ? 'var(--heading-text)' : 'var(--text)',
+                borderColor: active ? 'var(--heading)' : 'var(--control-border)',
+              }}
+            >
+              {preset.label}
+            </button>
+          );
+        })}
       </div>
 
       {/* Seven Weight Controls */}
@@ -133,13 +162,13 @@ export function ScoringPanel({
         style={{ borderColor: 'var(--border-subtle)', color: 'var(--muted)' }}
       >
         <p>
-          <strong style={{ color: 'var(--text)' }}>Fit calculation:</strong> Fit is a subjective estimate. Each weight applies to a 1–5 rating. A dash means too little information to rate that feature; missing ratings contribute a conservative 2/5 to Fit and fail any active range filter for that rating. Personal points (±20) apply last.
+          <strong style={{ color: 'var(--text)' }}>Fit calculation:</strong> Fit is a subjective estimate. Each weight applies to a 1–5 rating; missing ratings contribute a conservative 2/5 and fail active range filters. Ties break by exact unrounded Fit, higher data coverage, and lower CAD price. Personal points (±20) apply last.
         </p>
         <p>
-          <strong style={{ color: 'var(--text)' }}>Coverage & Value:</strong> Data coverage counts how many of eight fields (price through warranty) have usable details, measuring completeness rather than accuracy. Value uses the other six weighted ratings, adding 1 at $300 or less, subtracting 1 above $900, and subtracting 2 above $1,500 (clamped 1–5).
+          <strong style={{ color: 'var(--text)' }}>Coverage & Value:</strong> Data coverage counts how many of eight fields (price through warranty) have usable details. Value combines the other six weighted ratings with a smooth CAD price curve (+1 at $250 or less, neutral at $600, −1 at $1,200, and −2 at $2,200+, clamped 1–5).
         </p>
         <p>
-          <strong style={{ color: 'var(--text)' }}>Canadian pricing & checks:</strong> All amounts are CAD before tax and delivery. Budget ranges match overlapping ranges including starting prices; dated promotions drop out after expiry. Cooling gives full credit to confirmed mesh seats and backs. Dates refer to individual checks, not a full review of each listing.
+          <strong style={{ color: 'var(--text)' }}>Canadian pricing & checks:</strong> All amounts are CAD before tax and delivery. Budget ranges match overlapping ranges including starting prices. Mesh seat includes full mesh, hybrid mesh, and mesh-seat models; use Soft / flocked mesh for chenille, velvet, flannel, and knitted textiles.
         </p>
       </div>
     </section>

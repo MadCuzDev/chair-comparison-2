@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { ArrowDown, ArrowUp, Check, Eye, EyeOff, Info, Plus, Star } from 'lucide-react';
 import type { ColumnId, ComputedChair, RatingColumnId, RatingRangeMap } from '../types';
 import { FIELD_LABELS, PREFERENCE_COL, RATING_COLUMNS } from '../utils/scoring';
@@ -416,12 +416,19 @@ const ChairRow = React.memo(function ChairRow({
             }}
           >
             {text}
+            {col === 3 && chair.meta.softMesh && (
+              <div className="text-[11px] leading-tight" style={{ color: 'var(--accent)' }}>
+                {chair.meta.softMesh}
+              </div>
+            )}
           </td>
         );
       })}
     </tr>
   );
 });
+
+const PAGE_SIZE = 100;
 
 export function ChairTable({
   rows,
@@ -444,6 +451,15 @@ export function ChairTable({
   onInspectChair,
   onResetAll,
 }: ChairTableProps) {
+  const [visibleLimit, setVisibleLimit] = useState(PAGE_SIZE);
+
+  useEffect(() => {
+    setVisibleLimit(PAGE_SIZE);
+  }, [rows]);
+
+  const renderedRows = rows.length > visibleLimit ? rows.slice(0, visibleLimit) : rows;
+  const remaining = rows.length - renderedRows.length;
+
   return (
     <div
       className="overflow-hidden rounded-xl border"
@@ -577,7 +593,7 @@ export function ChairTable({
                 </td>
               </tr>
             ) : (
-              rows.map((chair) => (
+              renderedRows.map((chair) => (
                 <ChairRow
                   key={chair.id}
                   chair={chair}
@@ -599,6 +615,47 @@ export function ChairTable({
           </tbody>
         </table>
       </div>
+      {remaining > 0 && (
+        <div
+          className="flex flex-wrap items-center justify-between gap-3 border-t px-4 py-3 text-xs"
+          style={{
+            backgroundColor: 'var(--surface-subtle)',
+            borderColor: 'var(--border)',
+            color: 'var(--muted)',
+          }}
+        >
+          <span className="font-mono tabular-nums">
+            Showing <strong style={{ color: 'var(--text)' }}>{renderedRows.length}</strong> of{' '}
+            <strong style={{ color: 'var(--text)' }}>{rows.length}</strong> chairs
+          </span>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => setVisibleLimit((prev) => prev + PAGE_SIZE)}
+              className="rounded-lg border px-3 py-1.5 text-xs font-medium whitespace-nowrap shrink-0 transition-colors cursor-pointer"
+              style={{
+                backgroundColor: 'var(--control)',
+                borderColor: 'var(--control-border)',
+                color: 'var(--text)',
+              }}
+            >
+              Show {Math.min(PAGE_SIZE, remaining)} more
+            </button>
+            <button
+              type="button"
+              onClick={() => setVisibleLimit(rows.length)}
+              className="rounded-lg border px-3 py-1.5 text-xs font-medium whitespace-nowrap shrink-0 transition-colors cursor-pointer"
+              style={{
+                backgroundColor: 'var(--control)',
+                borderColor: 'var(--control-border)',
+                color: 'var(--accent)',
+              }}
+            >
+              Show all ({rows.length})
+            </button>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

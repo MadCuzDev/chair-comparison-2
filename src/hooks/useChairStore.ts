@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useDeferredValue, useEffect, useMemo, useState } from 'react';
 import { RAW_CHAIRS } from '../data/chairs';
 import type {
   ColumnId,
@@ -196,6 +196,15 @@ export function useChairStore() {
         persistWeights(next);
         return next;
       });
+    },
+    [persistWeights]
+  );
+
+  const applyWeightPreset = useCallback(
+    (presetWeights: readonly number[]) => {
+      const next = presetWeights.map((v) => Math.min(100, Math.max(0, Math.round(v))));
+      setWeights(next);
+      persistWeights(next);
     },
     [persistWeights]
   );
@@ -417,19 +426,27 @@ export function useChairStore() {
     [ratingRanges, visibleCols]
   );
 
+  const deferredWeights = useDeferredValue(weights);
+  const deferredQuery = useDeferredValue(filters.query);
+
+  const deferredFilters = useMemo(
+    () => (deferredQuery === filters.query ? filters : { ...filters, query: deferredQuery }),
+    [filters, deferredQuery]
+  );
+
   const allRows = useMemo(
     () =>
       RAW_CHAIRS.map((chair, idx) =>
-        computeChairRow(chair, idx, todayStr, weights, personalEnabled, points[chair[0]] ?? 0)
+        computeChairRow(chair, idx, todayStr, deferredWeights, personalEnabled, points[chair[0]] ?? 0)
       ),
-    [todayStr, weights, personalEnabled, points]
+    [todayStr, deferredWeights, personalEnabled, points]
   );
 
   const { rows: filteredRows, invalidPrice } = useMemo(
     () =>
       filterAndSortChairs(
         allRows,
-        filters,
+        deferredFilters,
         rangeInfo,
         favs,
         hiddenNames,
@@ -437,7 +454,7 @@ export function useChairStore() {
         sortCol,
         sortDir
       ),
-    [allRows, filters, rangeInfo, favs, hiddenNames, picked, sortCol, sortDir]
+    [allRows, deferredFilters, rangeInfo, favs, hiddenNames, picked, sortCol, sortDir]
   );
 
   const comparedChairs = useMemo(
@@ -460,6 +477,7 @@ export function useChairStore() {
     weights,
     weightSum,
     updateWeight,
+    applyWeightPreset,
     resetWeightsOnly,
     personalEnabled,
     togglePersonalEnabled,

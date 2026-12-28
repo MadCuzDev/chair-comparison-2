@@ -32,11 +32,14 @@ export type ListMode = '' | 'Favourites' | 'Hidden' | 'Selected';
 export type MaterialCategory =
   | ''
   | 'Full mesh'
+  | 'Hybrid mesh'
   | 'Mesh seat only'
   | 'Mesh option'
+  | 'Suspension'
   | 'Padded / mesh'
   | 'Other'
   | 'Unconfirmed';
+export type SoftMeshCategory = '' | 'Flocked / velvet' | 'Soft knit / textile';
 export type ConditionCategory =
   | ''
   | 'Standard'
@@ -93,12 +96,21 @@ export interface RangeBound {
 
 export type RatingRangeMap = Record<RatingColumnId, RangeBound>;
 
+export interface WeightPreset {
+  id: string;
+  label: string;
+  description: string;
+  weights: readonly number[];
+}
+
 export interface ChairMetadata {
   cost: number;
   upper: number;
   condition: Exclude<ConditionCategory, ''>;
   out: boolean;
   mat: Exclude<MaterialCategory, ''>;
+  softMesh: SoftMeshCategory;
+  softMeshNote: string;
   yes: boolean;
   adjustable: boolean;
   meshCover: string;
@@ -112,6 +124,7 @@ export interface ComputedChair {
   id: number;
   name: string;
   fit: number | null;
+  rawFit: number | null;
   autoScore: number | null;
   delta: number;
   priceDisplay: string;
@@ -144,6 +157,7 @@ export interface FilterState {
   lowCad: string;
   highCad: string;
   meshSeatOnly: boolean;
+  softMeshOnly: boolean;
   headrestIncluded: boolean;
   listedParts: boolean;
   material: MaterialCategory;

@@ -88,6 +88,7 @@ export function Toolbar({
     filters.condition !== '',
     filters.listMode !== '',
     filters.minCoverage !== '',
+    filters.softMeshOnly,
     filters.adjustableHeadrest,
     filters.excludeSoldOut,
     filters.pricedOnly,
@@ -434,8 +435,10 @@ export function Toolbar({
               >
                 <option value="">All materials</option>
                 <option value="Full mesh">Full mesh</option>
+                <option value="Hybrid mesh">Hybrid mesh</option>
                 <option value="Mesh seat only">Mesh seat only</option>
                 <option value="Mesh option">Mesh option</option>
+                <option value="Suspension">Suspension</option>
                 <option value="Padded / mesh">Padded / mesh</option>
                 <option value="Other">Other</option>
                 <option value="Unconfirmed">Unconfirmed</option>
@@ -502,6 +505,15 @@ export function Toolbar({
               </label>
 
               <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs pl-1">
+                <label className="inline-flex items-center gap-1.5 cursor-pointer select-none">
+                  <input
+                    type="checkbox"
+                    checked={filters.softMeshOnly}
+                    onChange={(e) => onUpdateFilter('softMeshOnly', e.target.checked)}
+                    className="h-4 w-4 rounded accent-[var(--accent)] cursor-pointer"
+                  />
+                  <span>Soft / flocked mesh</span>
+                </label>
                 <label className="inline-flex items-center gap-1.5 cursor-pointer select-none">
                   <input
                     type="checkbox"

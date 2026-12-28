@@ -46,6 +46,9 @@ export function ChairDetailDrawer({
   const specRows: { label: string; value: string; href?: string }[] = [
     { label: 'Seat / back', value: chair.seatBack },
     { label: 'Material class', value: chair.meta.mat },
+    ...(chair.meta.softMeshNote
+      ? [{ label: 'Mesh feel', value: `${chair.meta.softMesh} · ${chair.meta.softMeshNote}` }]
+      : []),
     { label: 'Recline lock', value: chair.recline },
     { label: 'Lumbar', value: chair.lumbar },
     { label: 'Armrests', value: chair.arms },

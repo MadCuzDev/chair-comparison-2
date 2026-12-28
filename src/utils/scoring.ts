@@ -1,3 +1,7 @@
+import {
+  PRICE_REFRESHED_2026_12_26_NAMES,
+  PRICE_REFRESHED_2026_12_27_NAMES,
+} from '../data/checkedNames';
 import type { RawChairTuple } from '../data/chairs';
 import type {
   ChairMetadata,
@@ -9,6 +13,8 @@ import type {
   MaterialCategory,
   RatingColumnId,
   RatingRangeMap,
+  SoftMeshCategory,
+  WeightPreset,
 } from '../types';
 
 export const PREFERENCE_COL: ColumnId = 22;
@@ -55,6 +61,39 @@ export const RATING_COLUMNS: readonly RatingColumnId[] = [1, 10, 11, 12, 13, 14,
 
 export const DEFAULT_WEIGHTS: readonly number[] = [11, 10, 14, 14, 9, 33, 9];
 
+export const WEIGHT_PRESETS: readonly WeightPreset[] = [
+  {
+    id: 'mesh-cooling',
+    label: 'Mesh & Cooling',
+    description: 'Default profile emphasizing full-mesh airflow and breathability.',
+    weights: [11, 10, 14, 14, 9, 33, 9],
+  },
+  {
+    id: 'balanced',
+    label: 'Balanced Ergonomics',
+    description: 'Even priority across fit, lumbar comfort, recline, durability, and price.',
+    weights: [18, 16, 16, 16, 12, 12, 10],
+  },
+  {
+    id: 'back-posture',
+    label: 'Back & Posture',
+    description: 'Prioritizes gentle lumbar, adjustability, and flexible recline.',
+    weights: [18, 28, 18, 14, 8, 6, 8],
+  },
+  {
+    id: 'commercial',
+    label: 'Long-Term Durability',
+    description: 'Favors 10–15 yr commercial warranties, parts availability, and build quality.',
+    weights: [16, 14, 14, 30, 8, 10, 8],
+  },
+  {
+    id: 'budget',
+    label: 'Budget Value',
+    description: 'Emphasizes performance per dollar without ignoring core ergonomics.',
+    weights: [14, 12, 12, 14, 30, 10, 8],
+  },
+];
+
 export const COMPARE_ROW_COLS: readonly ColumnId[] = [
   0, 1, 2, 24, 26, 27, 3, 4, 5, 6, 7, 8, 9, 25, 18, 10, 11, 12, 13, 14, 15, 16, 17, 28,
 ];
@@ -69,25 +108,6 @@ const PRICE_CHECKED_CHAIRS = new Set([
   'Hinomi X2 Pro',
   'IKEA STYRSPEL',
   'SIHOO M57',
-]);
-
-const PRICE_REFRESHED_2026_12_26_IDS = new Set([
-  0, 1, 2, 3, 4, 7, 10, 12, 15, 19, 20, 21, 22, 23, 25, 28, 30, 31, 32, 33, 34, 35, 37, 39, 40, 43,
-  45, 46, 47, 48, 49, 50, 51, 52, 53, 55, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 74, 76, 77, 78,
-  79, 80, 81, 82, 83, 84, 85, 87, 88, 89, 90, 91, 93, 94, 95, 96, 98, 100, 104, 105, 106, 108, 109,
-  110, 111, 114, 116, 118, 121, 141, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208,
-  209, 210, 216, 221, 222, 223, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238,
-  239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257,
-  258, 259, 260, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279,
-  280, 281, 282, 284, 285, 286, 287, 288, 289, 290, 291, 293, 294, 295, 296, 297, 298, 299, 300,
-  301, 302, 303, 304, 306, 307, 323, 324, 328, 329, 330, 331, 333, 334, 335, 336, 337, 338, 340,
-  341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359,
-  360, 361, 366, 367, 372, 373, 403, 404, 405, 406, 407, 408, 415, 418, 437, 438, 439, 440, 441,
-  442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 454, 455, 456, 457, 460, 461, 462, 465,
-  466, 467, 469, 470, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 499, 502, 503, 504, 508,
-  509, 510, 517, 518, 519, 521, 522, 527, 532, 533, 547, 548, 562, 563, 564, 565, 566, 567, 568,
-  569, 570, 571, 585, 599, 601, 606, 607, 608, 610, 611, 614, 615, 617, 618, 619, 621, 622, 623,
-  624, 625, 626, 627, 628, 636,
 ]);
 
 const SPECS_CHECKED_CHAIRS = new Set([
@@ -111,9 +131,74 @@ const SPECS_CHECKED_CHAIRS = new Set([
 
 const ADJUSTABLE_HEADREST_OVERRIDE = new Set([
   'IKEA STYRSPEL',
+  'IKEA JÄRVFJÄLLET',
   'Desky Vanguard Gaming Chair',
   'Razer Fujin Pro',
+  'Humanscale Freedom Headrest',
+  'Autonomous ErgoChair Ultra 2 · With headrest',
+  'X-Chair X2 K-Sport · floor model',
+  'AnthroDesk Ergonomic High-Back',
+  'Costway Adaptive Mesh · folding arms',
+  'Costway High Back Mesh Swivel',
+  'Moustache 6D Arms · MOFC-EQ-9029H',
+  'Moustache High Back Flip-Up · MOFC-1366F-G2',
+  'Techno High Back · 95340',
+  'OdinLake L3 · FlexBreath',
+  'OdinLake O3 · Ergo Butterfly 753',
+  'FlexiSpot BS14',
 ]);
+
+const SOFT_MESH_MAP: ReadonlyMap<string, { category: Exclude<SoftMeshCategory, ''>; note: string }> =
+  new Map([
+    [
+      'Hinomi H2 Pro',
+      { category: 'Flocked / velvet', note: 'AirDuroy™ chenille-flocked hybrid mesh' },
+    ],
+    [
+      'Hinomi Q2',
+      { category: 'Flocked / velvet', note: 'AirDuroy™ chenille-flocked hybrid mesh' },
+    ],
+    [
+      'SIHOO Doro S300',
+      { category: 'Flocked / velvet', note: 'Italian velvet + DuPont TPEE cloud mesh' },
+    ],
+    [
+      'Boulies EP460',
+      { category: 'Flocked / velvet', note: 'Airy chenille hybrid mesh seat & back' },
+    ],
+    [
+      'AndaSeat X-Air',
+      { category: 'Flocked / velvet', note: 'Mesh-flannel weave' },
+    ],
+    [
+      'AndaSeat X-Air Mega',
+      { category: 'Flocked / velvet', note: 'Mesh-flannel weave' },
+    ],
+    [
+      'Steelcase Karman High Back',
+      { category: 'Soft knit / textile', note: 'Intermix soft woven performance textile' },
+    ],
+    [
+      'Vitra Physix',
+      { category: 'Soft knit / textile', note: 'TrioKnit / FleeceNet continuous knitted sling' },
+    ],
+    [
+      'Humanscale Diffrient World',
+      { category: 'Soft knit / textile', note: 'Form-Sensing tri-panel textile mesh' },
+    ],
+    [
+      'Humanscale World One',
+      { category: 'Soft knit / textile', note: 'Form-Sensing tri-panel textile mesh' },
+    ],
+    [
+      'X-Chair X2 K-Sport · floor model',
+      { category: 'Soft knit / textile', note: 'K-Sport knitted advanced tensile mesh' },
+    ],
+    [
+      'X-Chair X2 HMT Wide + headrest',
+      { category: 'Soft knit / textile', note: 'K-Sport knitted advanced tensile mesh' },
+    ],
+  ]);
 
 const datePartsFormatter = new Intl.DateTimeFormat('en-CA', {
   timeZone: 'America/Toronto',
@@ -131,6 +216,63 @@ export function getTorontoToday(): string {
 
 export function isUnknownValue(v: string): boolean {
   return /^(Check|Verify|Varies|Unknown|Seller dependent|Unverified|—)|\?/.test(v);
+}
+
+/**
+ * Smooth piecewise-linear price modifier for the Value rating (no abrupt cliff jumps):
+ *   <= $250 CAD -> +1.0
+ *   $600 CAD    ->  0.0
+ *   $1,200 CAD  -> -1.0
+ *   >= $2,200   -> -2.0
+ */
+function computePriceModifier(cost: number): number {
+  if (cost <= 250) return 1;
+  if (cost <= 600) return 1 - (cost - 250) / 350;
+  if (cost <= 1200) return -(cost - 600) / 600;
+  if (cost <= 2200) return -1 - (cost - 1200) / 1000;
+  return -2;
+}
+
+function inferMeshCover(name: string, seat: string, cover: string): string {
+  if (/^ergoCentric tCentric/.test(name)) return '12 yr';
+  if (/^Allsteel (Acuity|Lyric|Relate)$/.test(name)) return '12 yr';
+  if (/^HON (Nucleus|Convergence)$/.test(name)) return '12 yr';
+  if (
+    name === 'Via Seating Genie' ||
+    name === 'Neutral Posture 8000 Series' ||
+    /^SitOnIt (Focus 2\.0|Torsa|Amplify|Wit)$/.test(name) ||
+    name === 'Global G1 Ergo Select' ||
+    name === 'Steelcase Reply Air' ||
+    /^9to5 Seating (Strata|Vault)$/.test(name) ||
+    /^Nightingale (CXO|IC2)/.test(name)
+  ) {
+    return '5 yr';
+  }
+  if (name === 'AIS Natick') return '3–5 yr';
+  if (name === 'AIS Devens') return '3 yr';
+  if (/^Autonomous ErgoChair (Pro|Ultra 2)/.test(name)) return '2 yr';
+  if (/^Razer Fujin/.test(name)) return 'Up to 1 yr';
+  if (name === 'ASUS ROG Destrier Core') return '1 yr';
+
+  const hasMesh = /mesh|suspension/i.test(seat);
+  if (!hasMesh) return '—';
+
+  // Extract explicit mesh/fabric/textile warranty durations directly from warranty text
+  const explicit = cover.match(/(\d+(?:–\d+)?)\s*yr[^•/]*(?:mesh|fabric|textile|upholstery)/i);
+  if (explicit) return `${explicit[1]} yr`;
+
+  // Commercial full-chair 12-15 yr mesh policies (Herman Miller, Steelcase, Haworth, Humanscale)
+  if (
+    /^(Herman Miller (Aeron Gaming|Mirra 2|Cosm|Sayl|Lino)|Steelcase Karman|Humanscale Diffrient World|Haworth (Fern|Zody))/.test(
+      name
+    ) &&
+    /(12|15)\s*yr/i.test(cover)
+  ) {
+    const yrs = cover.match(/(12|15)\s*yr/i);
+    if (yrs) return `${yrs[1]} yr`;
+  }
+
+  return '—';
 }
 
 export function computeMetadata(chair: RawChairTuple, day: string, id?: number): ChairMetadata {
@@ -159,6 +301,10 @@ export function computeMetadata(chair: RawChairTuple, day: string, id?: number):
   let mat: Exclude<MaterialCategory, ''> = 'Other';
   if (seat === 'Mesh') {
     mat = 'Full mesh';
+  } else if (seat === 'Hybrid mesh') {
+    mat = 'Hybrid mesh';
+  } else if (seat === 'Suspension') {
+    mat = 'Suspension';
   } else if (seat.startsWith('Mesh seat')) {
     mat = 'Mesh seat only';
   } else if (seat === 'Mesh option') {
@@ -169,42 +315,21 @@ export function computeMetadata(chair: RawChairTuple, day: string, id?: number):
     mat = 'Unconfirmed';
   }
 
+  const softEntry = SOFT_MESH_MAP.get(name);
+  const softMesh: SoftMeshCategory = softEntry?.category ?? '';
+  const softMeshNote = softEntry?.note ?? '';
+
   const yes = head === 'Yes' || head === 'Atlas' || head === 'Added';
   const adjustable =
     yes &&
-    (/(?:adjustable|[234]D|height.adjustable) headrest|headrest (?:adjusts|moves|provides \d)|height and (?:angle|tilt) headrest/i.test(
-      note
-    ) ||
+    (head === 'Atlas' ||
+      head === 'Added' ||
+      /(?:adjustable|[234]D|height.adjustable|multi-adjustable) (?:mesh )?(?:headrest|neck rest|neck cushion)|headrest (?:adjusts|moves|has|provides|travel)|height[\s/]+(?:and\s+)?(?:angle|tilt) headrest/i.test(
+        note
+      ) ||
       ADJUSTABLE_HEADREST_OVERRIDE.has(name));
 
-  let meshCover = '—';
-  if (/^ergoCentric tCentric/.test(name)) {
-    meshCover = '12 yr';
-  } else if (/^Allsteel (Acuity|Lyric|Relate)$/.test(name)) {
-    meshCover = '12 yr';
-  } else if (/^HON (Nucleus|Convergence)$/.test(name)) {
-    meshCover = '12 yr';
-  } else if (
-    name === 'Via Seating Genie' ||
-    name === 'Neutral Posture 8000 Series' ||
-    /^SitOnIt (Focus 2\.0|Torsa|Amplify|Wit)$/.test(name) ||
-    name === 'Global G1 Ergo Select' ||
-    name === 'Steelcase Reply Air' ||
-    /^9to5 Seating (Strata|Vault)$/.test(name) ||
-    /^Nightingale (CXO|IC2)/.test(name)
-  ) {
-    meshCover = '5 yr';
-  } else if (name === 'AIS Natick') {
-    meshCover = '3–5 yr';
-  } else if (name === 'AIS Devens') {
-    meshCover = '3 yr';
-  } else if (/^Autonomous ErgoChair (Pro|Ultra 2)/.test(name)) {
-    meshCover = '2 yr';
-  } else if (/^Razer Fujin/.test(name)) {
-    meshCover = 'Up to 1 yr';
-  } else if (name === 'ASUS ROG Destrier Core') {
-    meshCover = '1 yr';
-  }
+  const meshCover = inferMeshCover(name, seat, cover);
 
   const uncertain = isUnknownValue(lock);
   const known = [
@@ -221,7 +346,9 @@ export function computeMetadata(chair: RawChairTuple, day: string, id?: number):
   const coverage = Math.round((known.filter(Boolean).length / known.length) * 100);
 
   let checked = '—';
-  if ((id !== undefined && PRICE_REFRESHED_2026_12_26_IDS.has(id)) || PRICE_CHECKED_CHAIRS.has(name)) {
+  if (PRICE_REFRESHED_2026_12_27_NAMES.has(name)) {
+    checked = '2026-12-27 · Price';
+  } else if (PRICE_REFRESHED_2026_12_26_NAMES.has(name) || PRICE_CHECKED_CHAIRS.has(name)) {
     checked = '2026-12-26 · Price';
   } else if (id !== undefined && id >= 460) {
     checked = '2026-12-26 · Added';
@@ -243,6 +370,8 @@ export function computeMetadata(chair: RawChairTuple, day: string, id?: number):
     condition,
     out,
     mat,
+    softMesh,
+    softMeshNote,
     yes,
     adjustable,
     meshCover,
@@ -276,9 +405,8 @@ export function computeRatings(
   const qWeightSum = qWeights.reduce((s, v) => s + v, 0);
   const quality = r.reduce<number>((t, v, i) => t + (v ?? 2) * qWeights[i], 0) / qWeightSum;
 
-  const priceMod = meta.cost <= 300 ? 1 : meta.cost > 1500 ? -2 : meta.cost > 900 ? -1 : 0;
   r[4] = Number.isFinite(meta.cost)
-    ? Math.max(1, Math.min(5, Math.round(quality + priceMod)))
+    ? Math.max(1, Math.min(5, Math.round(quality + computePriceModifier(meta.cost))))
     : null;
 
   return r;
@@ -295,10 +423,12 @@ export function computeChairRow(
   const meta = computeMetadata(chair, day, id);
   const ratings = computeRatings(chair, meta, weights);
   const sum = weights.reduce((a, b) => a + b, 0);
-  const autoScore = sum
-    ? Math.round((ratings.reduce<number>((t, v, i) => t + weights[i] * (v === null ? 2 : v), 0) * 20) / sum)
+  const rawAuto = sum
+    ? (ratings.reduce<number>((t, v, i) => t + weights[i] * (v === null ? 2 : v), 0) * 20) / sum
     : null;
+  const autoScore = rawAuto !== null ? Math.round(rawAuto) : null;
   const delta = personalEnabled ? personalPoints : 0;
+  const rawFit = rawAuto !== null ? Math.min(100, Math.max(0, rawAuto + delta)) : null;
   const fit = autoScore !== null ? Math.min(100, Math.max(0, autoScore + delta)) : null;
 
   const priceDisplay = meta.expired ? '—' : chair[1];
@@ -330,6 +460,8 @@ export function computeChairRow(
     availability,
     meta.checked,
     meta.mat,
+    meta.softMesh,
+    meta.softMeshNote,
   ]
     .join(' ')
     .toLowerCase();
@@ -338,6 +470,7 @@ export function computeChairRow(
     id,
     name: chair[0],
     fit,
+    rawFit,
     autoScore,
     delta,
     priceDisplay,
@@ -493,6 +626,7 @@ export function createDefaultFilters(): FilterState {
     lowCad: '',
     highCad: '',
     meshSeatOnly: false,
+    softMeshOnly: false,
     headrestIncluded: false,
     listedParts: false,
     material: '',
@@ -504,6 +638,16 @@ export function createDefaultFilters(): FilterState {
     pricedOnly: false,
     knownMeshWarranty: false,
   };
+}
+
+function compareTieBreaker(a: ComputedChair, b: ComputedChair): number {
+  const fitDiff = (b.rawFit ?? -1) - (a.rawFit ?? -1);
+  if (Math.abs(fitDiff) > 1e-6) return fitDiff;
+  if (b.coverage !== a.coverage) return b.coverage - a.coverage;
+  const aCost = Number.isFinite(a.meta.cost) ? a.meta.cost : Infinity;
+  const bCost = Number.isFinite(b.meta.cost) ? b.meta.cost : Infinity;
+  if (aCost !== bCost) return aCost - bCost;
+  return a.name.localeCompare(b.name, 'en', { numeric: true });
 }
 
 export function filterAndSortChairs(
@@ -551,7 +695,15 @@ export function filterAndSortChairs(
         return false;
       }
     }
-    if (filters.meshSeatOnly && m.mat !== 'Full mesh' && m.mat !== 'Mesh seat only') return false;
+    if (
+      filters.meshSeatOnly &&
+      m.mat !== 'Full mesh' &&
+      m.mat !== 'Hybrid mesh' &&
+      m.mat !== 'Mesh seat only'
+    ) {
+      return false;
+    }
+    if (filters.softMeshOnly && m.softMesh === '') return false;
     if (filters.headrestIncluded && !m.yes) return false;
     if (filters.adjustableHeadrest && !m.adjustable) return false;
     if (filters.material && filters.material !== m.mat) return false;
@@ -587,7 +739,8 @@ export function filterAndSortChairs(
     const y = getCellRawValue(b, sortCol);
 
     if (sortCol === PREFERENCE_COL) {
-      return sortDir * (Number(x) - Number(y));
+      const diff = sortDir * (Number(x) - Number(y));
+      return diff !== 0 ? diff : compareTieBreaker(a, b);
     }
 
     const xMissing = x === null || x === '—';
@@ -596,19 +749,23 @@ export function filterAndSortChairs(
       return Number(xMissing) - Number(yMissing);
     }
 
-    if (sortCol === 2) {
-      return sortDir * (parseFloat(String(x)) - parseFloat(String(y)));
-    }
-    if (sortCol === 25) {
-      return (
+    let primary = 0;
+    if (sortCol === 1) {
+      primary = sortDir * ((a.rawFit ?? 0) - (b.rawFit ?? 0));
+      if (Math.abs(primary) < 1e-6) primary = 0;
+    } else if (sortCol === 2) {
+      primary = sortDir * (parseFloat(String(x)) - parseFloat(String(y)));
+    } else if (sortCol === 25) {
+      primary =
         sortDir *
-        (parseFloat(String(x).replace('Up to ', '')) - parseFloat(String(y).replace('Up to ', '')))
-      );
+        (parseFloat(String(x).replace('Up to ', '')) - parseFloat(String(y).replace('Up to ', '')));
+    } else if (typeof x === 'number' && typeof y === 'number') {
+      primary = sortDir * (x - y);
+    } else {
+      primary = sortDir * String(x).localeCompare(String(y), 'en', { numeric: true });
     }
-    if (typeof x === 'number' && typeof y === 'number') {
-      return sortDir * (x - y);
-    }
-    return sortDir * String(x).localeCompare(String(y), 'en', { numeric: true });
+
+    return primary !== 0 ? primary : compareTieBreaker(a, b);
   });
 
   return { rows: filtered, invalidPrice };
