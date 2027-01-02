@@ -1,6 +1,8 @@
 import {
+  ADDED_2027_01_02_NAMES,
   PRICE_REFRESHED_2026_12_26_NAMES,
   PRICE_REFRESHED_2026_12_27_NAMES,
+  PRICE_REFRESHED_2027_01_02_NAMES,
 } from '../data/checkedNames';
 import type { RawChairTuple } from '../data/chairs';
 import type {
@@ -33,7 +35,7 @@ export const FIELD_LABELS: Record<ColumnId, string> = {
   10: 'Adjustment',
   11: 'Gentle lumbar',
   12: 'Recline fit',
-  13: 'Durability & cover',
+  13: 'Warranty & parts',
   14: 'Value',
   15: 'Cooling / mesh',
   16: 'Head support',
@@ -51,7 +53,7 @@ export const RATING_FIELDS: readonly { col: RatingColumnId; label: string; weigh
   { col: 10, label: 'Adjustment', weightIndex: 0 },
   { col: 11, label: 'Gentle lumbar', weightIndex: 1 },
   { col: 12, label: 'Recline fit', weightIndex: 2 },
-  { col: 13, label: 'Durability & cover', weightIndex: 3 },
+  { col: 13, label: 'Warranty & parts', weightIndex: 3 },
   { col: 14, label: 'Value', weightIndex: 4 },
   { col: 15, label: 'Cooling / mesh', weightIndex: 5 },
   { col: 16, label: 'Head support', weightIndex: 6 },
@@ -59,38 +61,38 @@ export const RATING_FIELDS: readonly { col: RatingColumnId; label: string; weigh
 
 export const RATING_COLUMNS: readonly RatingColumnId[] = [1, 10, 11, 12, 13, 14, 15, 16];
 
-export const DEFAULT_WEIGHTS: readonly number[] = [11, 10, 14, 14, 9, 33, 9];
+export const DEFAULT_WEIGHTS: readonly number[] = [10, 9, 12, 28, 8, 25, 8];
 
 export const WEIGHT_PRESETS: readonly WeightPreset[] = [
   {
     id: 'mesh-cooling',
-    label: 'Mesh & Cooling',
-    description: 'Default profile emphasizing full-mesh airflow and breathability.',
-    weights: [11, 10, 14, 14, 9, 33, 9],
+    label: 'Mesh & Durability',
+    description: 'Default profile prioritizing warranty coverage, replacement part availability, and full-mesh cooling.',
+    weights: [10, 9, 12, 28, 8, 25, 8],
   },
   {
     id: 'balanced',
     label: 'Balanced Ergonomics',
-    description: 'Even priority across fit, lumbar comfort, recline, durability, and price.',
-    weights: [18, 16, 16, 16, 12, 12, 10],
+    description: 'Balanced priority across ergonomics, warranty/parts coverage, cooling, and price.',
+    weights: [15, 13, 14, 26, 10, 12, 10],
   },
   {
     id: 'back-posture',
     label: 'Back & Posture',
-    description: 'Prioritizes gentle lumbar, adjustability, and flexible recline.',
-    weights: [18, 28, 18, 14, 8, 6, 8],
+    description: 'Prioritizes gentle lumbar, adjustability, flexible recline, and long-term support.',
+    weights: [16, 25, 16, 21, 8, 6, 8],
   },
   {
     id: 'commercial',
     label: 'Long-Term Durability',
-    description: 'Favors 10–15 yr commercial warranties, parts availability, and build quality.',
-    weights: [16, 14, 14, 30, 8, 10, 8],
+    description: 'Heavily favors 10–15 yr commercial warranties, readily available replacement parts, and build quality.',
+    weights: [13, 12, 12, 40, 7, 8, 8],
   },
   {
     id: 'budget',
     label: 'Budget Value',
-    description: 'Emphasizes performance per dollar without ignoring core ergonomics.',
-    weights: [14, 12, 12, 14, 30, 10, 8],
+    description: 'Emphasizes performance per dollar while still protecting against short warranties and missing parts.',
+    weights: [12, 11, 11, 22, 26, 10, 8],
   },
 ];
 
@@ -146,6 +148,9 @@ const ADJUSTABLE_HEADREST_OVERRIDE = new Set([
   'OdinLake L3 · FlexBreath',
   'OdinLake O3 · Ergo Butterfly 753',
   'FlexiSpot BS14',
+  'Secretlab ATLAS · NEO Leatherette',
+  'Secretlab ATLAS · SoftWeave Plus',
+  'Secretlab ATLAS+ · NanoGen',
 ]);
 
 const SOFT_MESH_MAP: ReadonlyMap<string, { category: Exclude<SoftMeshCategory, ''>; note: string }> =
@@ -175,7 +180,15 @@ const SOFT_MESH_MAP: ReadonlyMap<string, { category: Exclude<SoftMeshCategory, '
       { category: 'Flocked / velvet', note: 'Mesh-flannel weave' },
     ],
     [
+      'Branch Ergonomic Chair Lite',
+      { category: 'Flocked / velvet', note: 'Flocked super-soft yarn mesh back (foam seat)' },
+    ],
+    [
       'Steelcase Karman High Back',
+      { category: 'Soft knit / textile', note: 'Intermix soft woven performance textile' },
+    ],
+    [
+      'Steelcase Karman · Standard',
       { category: 'Soft knit / textile', note: 'Intermix soft woven performance textile' },
     ],
     [
@@ -263,7 +276,7 @@ function inferMeshCover(name: string, seat: string, cover: string): string {
 
   // Commercial full-chair 12-15 yr mesh policies (Herman Miller, Steelcase, Haworth, Humanscale)
   if (
-    /^(Herman Miller (Aeron Gaming|Mirra 2|Cosm|Sayl|Lino)|Steelcase Karman|Humanscale Diffrient World|Haworth (Fern|Zody))/.test(
+    /^(Herman Miller (Aeron Gaming|Aeron Remastered · new|Mirra 2|Cosm|Sayl|Lino)|Steelcase Karman|Humanscale Diffrient World|Haworth (Fern|Zody|Very|Assure|x Xbox))/.test(
       name
     ) &&
     /(12|15)\s*yr/i.test(cover)
@@ -346,7 +359,11 @@ export function computeMetadata(chair: RawChairTuple, day: string, id?: number):
   const coverage = Math.round((known.filter(Boolean).length / known.length) * 100);
 
   let checked = '—';
-  if (PRICE_REFRESHED_2026_12_27_NAMES.has(name)) {
+  if (ADDED_2027_01_02_NAMES.has(name)) {
+    checked = '2027-01-02 · Added';
+  } else if (PRICE_REFRESHED_2027_01_02_NAMES.has(name)) {
+    checked = '2027-01-02 · Price';
+  } else if (PRICE_REFRESHED_2026_12_27_NAMES.has(name)) {
     checked = '2026-12-27 · Price';
   } else if (PRICE_REFRESHED_2026_12_26_NAMES.has(name) || PRICE_CHECKED_CHAIRS.has(name)) {
     checked = '2026-12-26 · Price';
@@ -391,7 +408,12 @@ export function computeRatings(
   if (isUnknownValue(chair[5]) && isUnknownValue(chair[7])) r[0] = null;
   if (isUnknownValue(chair[4])) r[1] = null;
   if (meta.uncertain) r[2] = null;
-  if (isUnknownValue(chair[8])) r[3] = null;
+  if (isUnknownValue(chair[8])) {
+    r[3] = null;
+  } else if (r[3] !== null && r[3] >= 3 && !/^(Direct|Retail|Dealer|Service)/i.test(chair[12])) {
+    // Penalize chairs lacking a confirmed replacement parts or manufacturer service channel
+    r[3] = Math.max(1, r[3] - 1);
+  }
   if (meta.mat === 'Unconfirmed') r[5] = null;
   if (meta.mat === 'Mesh option') r[5] = 4;
   if (meta.mat === 'Mesh seat only') r[5] = 4;

@@ -162,7 +162,7 @@ export function ScoringPanel({
         style={{ borderColor: 'var(--border-subtle)', color: 'var(--muted)' }}
       >
         <p>
-          <strong style={{ color: 'var(--text)' }}>Fit calculation:</strong> Fit is a subjective estimate. Each weight applies to a 1–5 rating; missing ratings contribute a conservative 2/5 and fail active range filters. Ties break by exact unrounded Fit, higher data coverage, and lower CAD price. Personal points (±20) apply last.
+          <strong style={{ color: 'var(--text)' }}>Fit calculation:</strong> Fit is a subjective estimate. Each weight applies to a 1–5 rating; missing ratings contribute a conservative 2/5 and fail active range filters. Warranty &amp; parts factors in both warranty coverage and confirmed replacement-part channels (Direct, Dealer, Retail, or Service). Ties break by exact unrounded Fit, higher data coverage, and lower CAD price. Personal points (±20) apply last.
         </p>
         <p>
           <strong style={{ color: 'var(--text)' }}>Coverage & Value:</strong> Data coverage counts how many of eight fields (price through warranty) have usable details. Value combines the other six weighted ratings with a smooth CAD price curve (+1 at $250 or less, neutral at $600, −1 at $1,200, and −2 at $2,200+, clamped 1–5).

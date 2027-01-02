@@ -44,6 +44,8 @@ function loadInitialTheme(): { theme: ThemeId; isExplicit: boolean } {
   return { theme: prefersDark ? 'dark' : 'light', isExplicit: false };
 }
 
+const LEGACY_DEFAULT_WEIGHTS = [11, 10, 14, 14, 9, 33, 9];
+
 function loadInitialWeights(): number[] {
   try {
     const saved = JSON.parse(localStorage.getItem(WEIGHTS_KEY) || 'null');
@@ -52,6 +54,9 @@ function loadInitialWeights(): number[] {
       saved.length === 7 &&
       saved.every((v) => typeof v === 'number' && Number.isFinite(v) && v >= 0 && v <= 100)
     ) {
+      if (saved.every((v, i) => v === LEGACY_DEFAULT_WEIGHTS[i])) {
+        return [...DEFAULT_WEIGHTS];
+      }
       return saved;
     }
   } catch {
