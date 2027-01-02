@@ -61,14 +61,14 @@ export const RATING_FIELDS: readonly { col: RatingColumnId; label: string; weigh
 
 export const RATING_COLUMNS: readonly RatingColumnId[] = [1, 10, 11, 12, 13, 14, 15, 16];
 
-export const DEFAULT_WEIGHTS: readonly number[] = [10, 9, 12, 28, 8, 25, 8];
+export const DEFAULT_WEIGHTS: readonly number[] = [8, 7, 9, 24, 6, 38, 8];
 
 export const WEIGHT_PRESETS: readonly WeightPreset[] = [
   {
     id: 'mesh-cooling',
     label: 'Mesh & Durability',
-    description: 'Default profile prioritizing warranty coverage, replacement part availability, and full-mesh cooling.',
-    weights: [10, 9, 12, 28, 8, 25, 8],
+    description: 'Default profile heavily favoring full-mesh airflow alongside warranty coverage and replacement part availability.',
+    weights: [8, 7, 9, 24, 6, 38, 8],
   },
   {
     id: 'balanced',
@@ -415,8 +415,13 @@ export function computeRatings(
     r[3] = Math.max(1, r[3] - 1);
   }
   if (meta.mat === 'Unconfirmed') r[5] = null;
-  if (meta.mat === 'Mesh option') r[5] = 4;
-  if (meta.mat === 'Mesh seat only') r[5] = 4;
+  if (meta.mat === 'Full mesh' || meta.mat === 'Suspension') r[5] = 5;
+  if (meta.mat === 'Hybrid mesh' || meta.mat === 'Mesh option' || meta.mat === 'Mesh seat only') {
+    r[5] = 4;
+  }
+  if (meta.mat === 'Padded / mesh' && r[5] !== null && r[5] > 3) {
+    r[5] = 3;
+  }
   if (isUnknownValue(chair[6])) r[6] = null;
 
   const qWeights = weights.map((v, i) => (i === 4 ? 0 : v));

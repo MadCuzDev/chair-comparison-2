@@ -44,7 +44,10 @@ function loadInitialTheme(): { theme: ThemeId; isExplicit: boolean } {
   return { theme: prefersDark ? 'dark' : 'light', isExplicit: false };
 }
 
-const LEGACY_DEFAULT_WEIGHTS = [11, 10, 14, 14, 9, 33, 9];
+const LEGACY_DEFAULT_WEIGHT_SETS: readonly (readonly number[])[] = [
+  [11, 10, 14, 14, 9, 33, 9],
+  [10, 9, 12, 28, 8, 25, 8],
+];
 
 function loadInitialWeights(): number[] {
   try {
@@ -54,7 +57,7 @@ function loadInitialWeights(): number[] {
       saved.length === 7 &&
       saved.every((v) => typeof v === 'number' && Number.isFinite(v) && v >= 0 && v <= 100)
     ) {
-      if (saved.every((v, i) => v === LEGACY_DEFAULT_WEIGHTS[i])) {
+      if (LEGACY_DEFAULT_WEIGHT_SETS.some((preset) => saved.every((v, i) => v === preset[i]))) {
         return [...DEFAULT_WEIGHTS];
       }
       return saved;
